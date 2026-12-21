@@ -4,7 +4,8 @@
 
 - GenRank.com 개발·영상 공모전 2027 **개발 트랙** 출품작 (출품자: 전건우)
 - 데이터 출처 표기: 화면 곳곳에 **`출처: GenRank.com`** 과 **측정 주**(예: `2026-52 · 2026-12-20 에디션`)가 항상 표시됩니다.
-- 서비스 주소(배포 후): _배포 시 README에 기입_ · GitHub: _공개 저장소 커밋 주소 제출 시 기입_
+- 서비스 주소: **https://genrank-ai-conflict-detector.onrender.com** (Render.com 무료 Web Service · Free 플랜)
+- GitHub: **https://github.com/rportgusjace-maker/genrank-ai-conflict-detector** (공개 저장소)
 
 ---
 
@@ -162,7 +163,7 @@ python -m unittest discover -s tests -v           # 33 tests
 
 ## 7. 배포
 
-- **Render** (가장 간단): 저장소 루트에 이 `app` 폴더를 두면 `render.yaml` 그대로 Blueprint 배포. 환경 변수 `GENRANK_API_KEY` 만 대시보드에서 입력(저장소에 올리지 않음). `healthCheckPath: /api/health`.
+- **Render** (현재 배포: https://genrank-ai-conflict-detector.onrender.com): 공개 저장소 `rportgusjace-maker/genrank-ai-conflict-detector` 의 `main` 브랜치를 Render Web Service(Free, Python 3)로 연결. Build Command `pip install -r requirements.txt`, Start Command `gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60`, 환경 변수 `GENRANK_API_KEY` 만 대시보드에서 입력(저장소에 올리지 않음). 무료 인스턴스는 비활성 상태가 길면 잠들어 첫 요청이 50초 이상 걸릴 수 있음. `render.yaml` Blueprint 로도 같은 설정을 재현할 수 있음(`healthCheckPath: /api/health`).
 - **Docker / Cloud Run / Fly.io / Railway** 등: `Dockerfile` 빌드 후 `PORT` 환경 변수와 `GENRANK_API_KEY` 전달. 캐시를 유지하려면 `GENRANK_CACHE_DIR` 를 영속 볼륨으로 연결.
 - 배포 후 첫 접속(또는 `scripts/build_collision_index.py`) 때 인덱스가 만들어집니다. `/api/health` 로 `mode: live`, `week_label`, `api_calls_today`, `quota` 를 확인하세요.
 - 배포 직후 README 상단의 "서비스 주소" 를 실제 주소로 바꿔 주세요.
