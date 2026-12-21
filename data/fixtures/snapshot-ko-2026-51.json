@@ -1,0 +1,5832 @@
+{
+ "_meta": {
+  "note": "로컬 개발·데모용 오프라인 스냅샷입니다. 2026-12-19 공개 페이지에서 손으로 옮긴 2026-51주(2026-12-13 에디션) 데이터 4개 카테고리만 담았습니다. GENRANK_API_KEY를 설정하면 이 파일 대신 GenRank.com API v2를 서버에서 호출합니다.",
+  "language": "ko",
+  "week_start": "2026-12-13",
+  "edition_date": "2026-12-13",
+  "snapshot_taken": "2026-12-19",
+  "source": "GenRank.com",
+  "detailed_categories": [
+   "software-entertainment-videostreaming",
+   "software-social-dating",
+   "content-youtube",
+   "services-logistics-courier"
+  ],
+  "citation_note": "citations.by_model은 '가장 좋은 영상 스트리밍 앱은?' 질문 페이지의 AI별 출처 목록을 질문 1개 기준으로 옮긴 샘플입니다(카테고리 전체 집계 아님)."
+ },
+ "responses": {
+  "GET /models": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "models": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "ChatGPT",
+     "provider": "OpenAI",
+     "weight": 0.25,
+     "effective_from": "2026-12-06",
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "naver/ai-briefing",
+     "name": "네이버 AI 브리핑",
+     "provider": "Naver",
+     "weight": 0.23,
+     "effective_from": "2026-12-06",
+     "web_search": true,
+     "collection": "serp"
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude",
+     "provider": "Anthropic",
+     "weight": 0.19,
+     "effective_from": "2026-12-06",
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini",
+     "provider": "Google",
+     "weight": 0.16,
+     "effective_from": "2026-12-06",
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "google/ai-overviews",
+     "name": "구글 AI 개요",
+     "provider": "Google",
+     "weight": 0.09,
+     "effective_from": "2026-12-06",
+     "web_search": true,
+     "collection": "serp"
+    },
+    {
+     "model_id": "naver/ai-tab",
+     "name": "네이버 AI탭",
+     "provider": "Naver",
+     "weight": 0.08,
+     "effective_from": "2026-12-06",
+     "web_search": true,
+     "collection": "serp"
+    }
+   ],
+   "retired": []
+  },
+  "GET /categories/software-entertainment-videostreaming/matrix": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "software-entertainment-videostreaming",
+    "name_ko": "영상 스트리밍 앱",
+    "name_en": "Video Streaming Apps",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "window": {
+    "from_week": "2026-11-22",
+    "to_week": "2026-12-13"
+   },
+   "surfaces": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "ChatGPT",
+     "role": "scored",
+     "weight": 0.25
+    },
+    {
+     "model_id": "naver/ai-briefing",
+     "name": "네이버 AI 브리핑",
+     "role": "scored",
+     "weight": 0.23
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude",
+     "role": "scored",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini",
+     "role": "scored",
+     "weight": 0.16
+    },
+    {
+     "model_id": "google/ai-overviews",
+     "name": "구글 AI 개요",
+     "role": "scored",
+     "weight": 0.09
+    },
+    {
+     "model_id": "naver/ai-tab",
+     "name": "네이버 AI탭",
+     "role": "scored",
+     "weight": 0.08
+    }
+   ],
+   "rows": [
+    {
+     "id": "29dc91e3-70d2-5b5e-848a-fad953f2a777",
+     "slug": "fx-c2e3a18812",
+     "name": "넷플릭스",
+     "rank": 1,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 20
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 22
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 23
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 24
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 24
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 22
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 135
+     }
+    },
+    {
+     "id": "0fe2a010-d2e9-5e59-b1bc-73f61cfa8b1b",
+     "slug": "fx-ecd607aa56",
+     "name": "TVING",
+     "rank": 2,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 16
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 18
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 24
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 24
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 27
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 23
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 132
+     }
+    },
+    {
+     "id": "0074a5ec-53d3-597a-9892-2e60d1f89aed",
+     "slug": "fx-31c2790000",
+     "name": "쿠팡플레이",
+     "rank": 3,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 21
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 13
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 18
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 22
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 20
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 19
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 113
+     }
+    },
+    {
+     "id": "dae8786f-6e89-5ece-bda8-deaa99605d2c",
+     "slug": "fx-164cb06bcd",
+     "name": "디즈니+",
+     "rank": 4,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 10
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 18
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 20
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 13
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 16
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 15
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 92
+     }
+    },
+    {
+     "id": "75d35c03-13dd-5b12-b922-9aa1425d0120",
+     "slug": "fx-915133f487",
+     "name": "Wavve",
+     "rank": 5,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 11
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 9
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 19
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 11
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 19
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 13
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 82
+     }
+    },
+    {
+     "id": "18f42221-cde3-562c-ab24-96e75ee9480e",
+     "slug": "fx-b6b61b1713",
+     "name": "라프텔",
+     "rank": 6,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 5
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 6
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 4
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 27
+     }
+    },
+    {
+     "id": "2a2b6297-eff9-532d-8062-a056d9195253",
+     "slug": "fx-0a510583e7",
+     "name": "왓챠",
+     "rank": 7,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 8
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 6
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 6
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 5
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 33
+     }
+    },
+    {
+     "id": "f924316f-70b3-5327-8150-0f35fc77ba52",
+     "slug": "fx-ba8328b989",
+     "name": "SPOTV NOW",
+     "rank": 8,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 4
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 24
+     }
+    },
+    {
+     "id": "f712fc53-39d8-5f22-8ffe-2b45797b748f",
+     "slug": "fx-dd765426f1",
+     "name": "유튜브 키즈",
+     "rank": 9,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 7
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 2
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 19
+     }
+    },
+    {
+     "id": "515b1d87-040b-54ee-a99a-18ea1e0edd07",
+     "slug": "fx-1fffef9c23",
+     "name": "YouTube",
+     "rank": 10,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 7
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 3
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 18
+     }
+    },
+    {
+     "id": "df257397-4b14-5de2-a5cc-6528775c0072",
+     "slug": "fx-81e5f4b18c",
+     "name": "PBS Kids",
+     "rank": 11,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 8
+     }
+    },
+    {
+     "id": "f9411e51-bf1f-5e1d-b940-0b4167dff415",
+     "slug": "fx-030cc45a13",
+     "name": "네이버 플러스",
+     "rank": 12,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 2
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 10
+     }
+    },
+    {
+     "id": "8d48ffce-0c1b-5ddd-af04-c833098a2d64",
+     "slug": "fx-ba7f3de7d5",
+     "name": "Pluto TV",
+     "rank": 13,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 3
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 9
+     }
+    },
+    {
+     "id": "6b1dda33-498a-5adc-929c-dbf863789d10",
+     "slug": "fx-28f4c43b47",
+     "name": "쿠팡 와우",
+     "rank": 14,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 1
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 6
+     }
+    },
+    {
+     "id": "a3c443e2-5b44-5bd8-9083-e08bf72b5edd",
+     "slug": "fx-7bde206973",
+     "name": "크런치롤",
+     "rank": 15,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 6
+     }
+    }
+   ]
+  },
+  "GET /categories/software-entertainment-videostreaming/rankings": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "software-entertainment-videostreaming",
+    "name_ko": "영상 스트리밍 앱",
+    "name_en": "Video Streaming Apps",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "week_start": "2026-12-13",
+   "previous_week": "2026-12-06",
+   "methodology_version": "7.1",
+   "total": 98,
+   "offset": 0,
+   "rankings": [
+    {
+     "id": "29dc91e3-70d2-5b5e-848a-fad953f2a777",
+     "slug": "fx-c2e3a18812",
+     "name": "넷플릭스",
+     "rank": 1,
+     "score": 442.9,
+     "previous_rank": 1
+    },
+    {
+     "id": "0fe2a010-d2e9-5e59-b1bc-73f61cfa8b1b",
+     "slug": "fx-ecd607aa56",
+     "name": "TVING",
+     "rank": 2,
+     "score": 407.2,
+     "previous_rank": 2
+    },
+    {
+     "id": "0074a5ec-53d3-597a-9892-2e60d1f89aed",
+     "slug": "fx-31c2790000",
+     "name": "쿠팡플레이",
+     "rank": 3,
+     "score": 340.6,
+     "previous_rank": 3
+    },
+    {
+     "id": "dae8786f-6e89-5ece-bda8-deaa99605d2c",
+     "slug": "fx-164cb06bcd",
+     "name": "디즈니+",
+     "rank": 4,
+     "score": 267.3,
+     "previous_rank": 4
+    },
+    {
+     "id": "75d35c03-13dd-5b12-b922-9aa1425d0120",
+     "slug": "fx-915133f487",
+     "name": "Wavve",
+     "rank": 5,
+     "score": 218.7,
+     "previous_rank": 5
+    },
+    {
+     "id": "18f42221-cde3-562c-ab24-96e75ee9480e",
+     "slug": "fx-b6b61b1713",
+     "name": "라프텔",
+     "rank": 6,
+     "score": 107.8,
+     "previous_rank": 6
+    },
+    {
+     "id": "2a2b6297-eff9-532d-8062-a056d9195253",
+     "slug": "fx-0a510583e7",
+     "name": "왓챠",
+     "rank": 7,
+     "score": 96.7,
+     "previous_rank": 7
+    },
+    {
+     "id": "f924316f-70b3-5327-8150-0f35fc77ba52",
+     "slug": "fx-ba8328b989",
+     "name": "SPOTV NOW",
+     "rank": 8,
+     "score": 67.6,
+     "previous_rank": 8
+    },
+    {
+     "id": "f712fc53-39d8-5f22-8ffe-2b45797b748f",
+     "slug": "fx-dd765426f1",
+     "name": "유튜브 키즈",
+     "rank": 9,
+     "score": 59.9,
+     "previous_rank": 9
+    },
+    {
+     "id": "515b1d87-040b-54ee-a99a-18ea1e0edd07",
+     "slug": "fx-1fffef9c23",
+     "name": "YouTube",
+     "rank": 10,
+     "score": 45.7,
+     "previous_rank": 10
+    },
+    {
+     "id": "df257397-4b14-5de2-a5cc-6528775c0072",
+     "slug": "fx-81e5f4b18c",
+     "name": "PBS Kids",
+     "rank": 11,
+     "score": 27.3,
+     "previous_rank": null
+    },
+    {
+     "id": "f9411e51-bf1f-5e1d-b940-0b4167dff415",
+     "slug": "fx-030cc45a13",
+     "name": "네이버 플러스",
+     "rank": 12,
+     "score": 26.9,
+     "previous_rank": null
+    },
+    {
+     "id": "8d48ffce-0c1b-5ddd-af04-c833098a2d64",
+     "slug": "fx-ba7f3de7d5",
+     "name": "Pluto TV",
+     "rank": 13,
+     "score": 20.6,
+     "previous_rank": null
+    },
+    {
+     "id": "6b1dda33-498a-5adc-929c-dbf863789d10",
+     "slug": "fx-28f4c43b47",
+     "name": "쿠팡 와우",
+     "rank": 14,
+     "score": 18.8,
+     "previous_rank": 18
+    },
+    {
+     "id": "a3c443e2-5b44-5bd8-9083-e08bf72b5edd",
+     "slug": "fx-7bde206973",
+     "name": "크런치롤",
+     "rank": 15,
+     "score": 18.1,
+     "previous_rank": null
+    }
+   ]
+  },
+  "GET /categories/software-social-dating/matrix": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "software-social-dating",
+    "name_ko": "데이팅 앱",
+    "name_en": "Dating Apps",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "window": {
+    "from_week": "2026-11-22",
+    "to_week": "2026-12-13"
+   },
+   "surfaces": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "ChatGPT",
+     "role": "scored",
+     "weight": 0.25
+    },
+    {
+     "model_id": "naver/ai-briefing",
+     "name": "네이버 AI 브리핑",
+     "role": "scored",
+     "weight": 0.23
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude",
+     "role": "scored",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini",
+     "role": "scored",
+     "weight": 0.16
+    },
+    {
+     "model_id": "google/ai-overviews",
+     "name": "구글 AI 개요",
+     "role": "scored",
+     "weight": 0.09
+    },
+    {
+     "model_id": "naver/ai-tab",
+     "name": "네이버 AI탭",
+     "role": "scored",
+     "weight": 0.08
+    }
+   ],
+   "rows": [
+    {
+     "id": "6e6eb462-1de1-522e-afbe-410aa549c88c",
+     "slug": "fx-8508f851c7",
+     "name": "Tinder",
+     "rank": 1,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 14
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 12
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 15
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 14
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 12
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 17
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 84
+     }
+    },
+    {
+     "id": "cf57f21c-e919-56d3-889f-46d7722ea316",
+     "slug": "fx-b09ffe1d19",
+     "name": "범블",
+     "rank": 2,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 10
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 19
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 11
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 11
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 11
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 68
+     }
+    },
+    {
+     "id": "540281a4-1df6-56e2-8908-311a93c99b2b",
+     "slug": "fx-e0f93b652c",
+     "name": "스카이피플",
+     "rank": 3,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 11
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 10
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 8
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 13
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 11
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 3
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 56
+     }
+    },
+    {
+     "id": "7154502f-3e75-5327-b142-6e97f55e1901",
+     "slug": "fx-1806889f1e",
+     "name": "Hinge",
+     "rank": 4,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 8
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 20
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 11
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 7
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 54
+     }
+    },
+    {
+     "id": "a88b72bb-73e9-5bd6-9f5c-1988d802e5f9",
+     "slug": "fx-47a5740e90",
+     "name": "블릿",
+     "rank": 5,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 8
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 5
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 10
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 10
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 2
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 39
+     }
+    },
+    {
+     "id": "89691cfd-826f-543c-be74-72d4624b98b4",
+     "slug": "fx-c3b536de18",
+     "name": "글램",
+     "rank": 6,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 9
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 5
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 12
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 12
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 7
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 51
+     }
+    },
+    {
+     "id": "4279a5b7-e742-5afc-b5b7-d2afccecc79e",
+     "slug": "fx-e069a6bd2f",
+     "name": "위피",
+     "rank": 7,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 10
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 9
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 9
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 10
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 45
+     }
+    },
+    {
+     "id": "57cc6bf0-c89b-5e25-930e-cf71c9a6fdb1",
+     "slug": "fx-4f20825444",
+     "name": "정오의데이트",
+     "rank": 8,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 5
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 12
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 7
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 9
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 45
+     }
+    },
+    {
+     "id": "34a8b907-9138-5ea6-9a7b-1eb9ca3caf52",
+     "slug": "fx-2cadbe2f77",
+     "name": "커피한잔",
+     "rank": 9,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 5
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 3
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 30
+     }
+    },
+    {
+     "id": "77c971b2-7916-5f93-8cb9-c3816e45e951",
+     "slug": "fx-a0e0eca5ec",
+     "name": "골드스푼",
+     "rank": 10,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 7
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 5
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 13
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 33
+     }
+    },
+    {
+     "id": "34c0e350-1acf-559c-b063-375ad6be82f3",
+     "slug": "fx-84dba8897b",
+     "name": "CMB",
+     "rank": 11,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 1
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 1
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 6
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 5
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 2
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 21
+     }
+    },
+    {
+     "id": "5fc06ca5-38c0-52ae-be4d-024e74f90bbc",
+     "slug": "fx-1d102f4ee5",
+     "name": "OkCupid",
+     "rank": 12,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 2
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 12
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 1
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 17
+     }
+    },
+    {
+     "id": "095c9e9f-0fa8-589d-8d6d-78d9050677d3",
+     "slug": "fx-6031c4dfbf",
+     "name": "미프",
+     "rank": 13,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 2
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 14
+     }
+    },
+    {
+     "id": "49501e38-53a2-514e-9a61-7a68294b7e7f",
+     "slug": "fx-0d27c9013f",
+     "name": "eharmony",
+     "rank": 14,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 2
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 10
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 12
+     }
+    },
+    {
+     "id": "1d785f03-77cb-5994-a919-9cfe0b1a3f4f",
+     "slug": "fx-04b88a53a8",
+     "name": "Match.com",
+     "rank": 15,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 24,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 24,
+       "mentions": 2
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 24,
+       "mentions": 11
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 24,
+       "mentions": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 24,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 24,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 144,
+      "mentions": 13
+     }
+    }
+   ]
+  },
+  "GET /categories/software-social-dating/rankings": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "software-social-dating",
+    "name_ko": "데이팅 앱",
+    "name_en": "Dating Apps",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "week_start": "2026-12-13",
+   "previous_week": "2026-12-06",
+   "methodology_version": "7.1",
+   "total": 84,
+   "offset": 0,
+   "rankings": [
+    {
+     "id": "6e6eb462-1de1-522e-afbe-410aa549c88c",
+     "slug": "fx-8508f851c7",
+     "name": "Tinder",
+     "rank": 1,
+     "score": 303.2,
+     "previous_rank": 1
+    },
+    {
+     "id": "cf57f21c-e919-56d3-889f-46d7722ea316",
+     "slug": "fx-b09ffe1d19",
+     "name": "범블",
+     "rank": 2,
+     "score": 192.8,
+     "previous_rank": 2
+    },
+    {
+     "id": "540281a4-1df6-56e2-8908-311a93c99b2b",
+     "slug": "fx-e0f93b652c",
+     "name": "스카이피플",
+     "rank": 3,
+     "score": 177.2,
+     "previous_rank": 3
+    },
+    {
+     "id": "7154502f-3e75-5327-b142-6e97f55e1901",
+     "slug": "fx-1806889f1e",
+     "name": "Hinge",
+     "rank": 4,
+     "score": 165.4,
+     "previous_rank": 4
+    },
+    {
+     "id": "a88b72bb-73e9-5bd6-9f5c-1988d802e5f9",
+     "slug": "fx-47a5740e90",
+     "name": "블릿",
+     "rank": 5,
+     "score": 143.4,
+     "previous_rank": 6
+    },
+    {
+     "id": "89691cfd-826f-543c-be74-72d4624b98b4",
+     "slug": "fx-c3b536de18",
+     "name": "글램",
+     "rank": 6,
+     "score": 141.4,
+     "previous_rank": 7
+    },
+    {
+     "id": "4279a5b7-e742-5afc-b5b7-d2afccecc79e",
+     "slug": "fx-e069a6bd2f",
+     "name": "위피",
+     "rank": 7,
+     "score": 127.6,
+     "previous_rank": 5
+    },
+    {
+     "id": "57cc6bf0-c89b-5e25-930e-cf71c9a6fdb1",
+     "slug": "fx-4f20825444",
+     "name": "정오의데이트",
+     "rank": 8,
+     "score": 108.1,
+     "previous_rank": 8
+    },
+    {
+     "id": "34a8b907-9138-5ea6-9a7b-1eb9ca3caf52",
+     "slug": "fx-2cadbe2f77",
+     "name": "커피한잔",
+     "rank": 9,
+     "score": 93.9,
+     "previous_rank": 9
+    },
+    {
+     "id": "77c971b2-7916-5f93-8cb9-c3816e45e951",
+     "slug": "fx-a0e0eca5ec",
+     "name": "골드스푼",
+     "rank": 10,
+     "score": 87.7,
+     "previous_rank": 10
+    },
+    {
+     "id": "34c0e350-1acf-559c-b063-375ad6be82f3",
+     "slug": "fx-84dba8897b",
+     "name": "CMB",
+     "rank": 11,
+     "score": 52.3,
+     "previous_rank": 12
+    },
+    {
+     "id": "5fc06ca5-38c0-52ae-be4d-024e74f90bbc",
+     "slug": "fx-1d102f4ee5",
+     "name": "OkCupid",
+     "rank": 12,
+     "score": 47.0,
+     "previous_rank": 11
+    },
+    {
+     "id": "095c9e9f-0fa8-589d-8d6d-78d9050677d3",
+     "slug": "fx-6031c4dfbf",
+     "name": "미프",
+     "rank": 13,
+     "score": 44.3,
+     "previous_rank": null
+    },
+    {
+     "id": "49501e38-53a2-514e-9a61-7a68294b7e7f",
+     "slug": "fx-0d27c9013f",
+     "name": "eharmony",
+     "rank": 14,
+     "score": 40.6,
+     "previous_rank": null
+    },
+    {
+     "id": "1d785f03-77cb-5994-a919-9cfe0b1a3f4f",
+     "slug": "fx-04b88a53a8",
+     "name": "Match.com",
+     "rank": 15,
+     "score": 37.5,
+     "previous_rank": 20
+    }
+   ]
+  },
+  "GET /categories/content-youtube/matrix": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "content-youtube",
+    "name_ko": "유튜브 채널",
+    "name_en": "YouTube Channels",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "window": {
+    "from_week": "2026-11-22",
+    "to_week": "2026-12-13"
+   },
+   "surfaces": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "ChatGPT",
+     "role": "scored",
+     "weight": 0.25
+    },
+    {
+     "model_id": "naver/ai-briefing",
+     "name": "네이버 AI 브리핑",
+     "role": "scored",
+     "weight": 0.23
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude",
+     "role": "scored",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini",
+     "role": "scored",
+     "weight": 0.16
+    },
+    {
+     "model_id": "google/ai-overviews",
+     "name": "구글 AI 개요",
+     "role": "scored",
+     "weight": 0.09
+    },
+    {
+     "model_id": "naver/ai-tab",
+     "name": "네이버 AI탭",
+     "role": "scored",
+     "weight": 0.08
+    }
+   ],
+   "rows": [
+    {
+     "id": "4e9cb22c-9ae1-588e-8f4f-10a9e357ef23",
+     "slug": "fx-e898240bdd",
+     "name": "숏박스",
+     "rank": 1,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 7
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 21
+     }
+    },
+    {
+     "id": "44154acb-3708-5593-bc5f-6cae68caa1fd",
+     "slug": "fx-af975f4bfd",
+     "name": "피식대학",
+     "rank": 2,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 6
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 6
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 21
+     }
+    },
+    {
+     "id": "0a9a9b4e-3800-549d-8082-edaa2f20c710",
+     "slug": "fx-83e1ce6635",
+     "name": "쯔양 (유튜브 채널)",
+     "rank": 3,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 7
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 5
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 1
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 23
+     }
+    },
+    {
+     "id": "a2c948c3-51a1-52aa-8734-7611908e7761",
+     "slug": "fx-2124ae805e",
+     "name": "핑크퐁",
+     "rank": 4,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 4
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 17
+     }
+    },
+    {
+     "id": "44c467ac-af59-5348-b2cb-2922159dfd45",
+     "slug": "fx-bf88dc49f7",
+     "name": "테크몽",
+     "rank": 5,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 2
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 16
+     }
+    },
+    {
+     "id": "146d78aa-4124-5303-a119-6dd5de85607e",
+     "slug": "fx-117f5ee5e5",
+     "name": "DONA 도나",
+     "rank": 6,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 12
+     }
+    },
+    {
+     "id": "a0e20730-0f52-5583-809e-c707713d4109",
+     "slug": "fx-474c7fab8d",
+     "name": "고몽",
+     "rank": 7,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 14
+     }
+    },
+    {
+     "id": "3d1e3c00-39d7-58c4-abc8-57671b681304",
+     "slug": "fx-b37d928b87",
+     "name": "Pororo",
+     "rank": 8,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 3
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 16
+     }
+    },
+    {
+     "id": "b41684bf-e7fb-5de6-9d89-769df85c5ff8",
+     "slug": "fx-6a350858df",
+     "name": "뜬뜬",
+     "rank": 9,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 14
+     }
+    },
+    {
+     "id": "ae6f8dd2-7184-5e78-8883-4d2b90368b4e",
+     "slug": "fx-f63b6f5d3c",
+     "name": "EBS Kids",
+     "rank": 10,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 13
+     }
+    },
+    {
+     "id": "6ac5bf90-888a-52cd-8ab4-52cb7e49c45b",
+     "slug": "fx-c2a02d1d2e",
+     "name": "김시선",
+     "rank": 11,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 16
+     }
+    },
+    {
+     "id": "5aaaba3b-9dc8-5bd1-9f63-c323290efd29",
+     "slug": "fx-18949c5729",
+     "name": "Hamzy (유튜브 채널)",
+     "rank": 12,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 18
+     }
+    },
+    {
+     "id": "04682797-d5dc-5d4e-a198-73e33c90bffa",
+     "slug": "fx-df11102122",
+     "name": "침착맨",
+     "rank": 13,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 6
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 16
+     }
+    },
+    {
+     "id": "e81ea144-4f54-5b37-b390-761ceddab9ad",
+     "slug": "fx-cba6be1131",
+     "name": "hahaha",
+     "rank": 14,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 2
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 1
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 0
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 14
+     }
+    },
+    {
+     "id": "b667dca3-d5a9-5983-ac44-738ece191102",
+     "slug": "fx-8e6e0b46e1",
+     "name": "GONGSAM TABLE",
+     "rank": 15,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 28,
+       "mentions": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 28,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 28,
+       "mentions": 1
+      }
+     ],
+     "total": {
+      "trials": 168,
+      "mentions": 17
+     }
+    }
+   ]
+  },
+  "GET /categories/content-youtube/rankings": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "content-youtube",
+    "name_ko": "유튜브 채널",
+    "name_en": "YouTube Channels",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "week_start": "2026-12-13",
+   "previous_week": "2026-12-06",
+   "methodology_version": "7.1",
+   "total": 454,
+   "offset": 0,
+   "rankings": [
+    {
+     "id": "4e9cb22c-9ae1-588e-8f4f-10a9e357ef23",
+     "slug": "fx-e898240bdd",
+     "name": "숏박스",
+     "rank": 1,
+     "score": 68.8,
+     "previous_rank": 2
+    },
+    {
+     "id": "44154acb-3708-5593-bc5f-6cae68caa1fd",
+     "slug": "fx-af975f4bfd",
+     "name": "피식대학",
+     "rank": 2,
+     "score": 67.8,
+     "previous_rank": 3
+    },
+    {
+     "id": "0a9a9b4e-3800-549d-8082-edaa2f20c710",
+     "slug": "fx-83e1ce6635",
+     "name": "쯔양 (유튜브 채널)",
+     "rank": 3,
+     "score": 63.9,
+     "previous_rank": 1
+    },
+    {
+     "id": "a2c948c3-51a1-52aa-8734-7611908e7761",
+     "slug": "fx-2124ae805e",
+     "name": "핑크퐁",
+     "rank": 4,
+     "score": 59.4,
+     "previous_rank": 4
+    },
+    {
+     "id": "44c467ac-af59-5348-b2cb-2922159dfd45",
+     "slug": "fx-bf88dc49f7",
+     "name": "테크몽",
+     "rank": 5,
+     "score": 54.5,
+     "previous_rank": 9
+    },
+    {
+     "id": "146d78aa-4124-5303-a119-6dd5de85607e",
+     "slug": "fx-117f5ee5e5",
+     "name": "DONA 도나",
+     "rank": 6,
+     "score": 53.6,
+     "previous_rank": 16
+    },
+    {
+     "id": "a0e20730-0f52-5583-809e-c707713d4109",
+     "slug": "fx-474c7fab8d",
+     "name": "고몽",
+     "rank": 7,
+     "score": 53.2,
+     "previous_rank": 5
+    },
+    {
+     "id": "3d1e3c00-39d7-58c4-abc8-57671b681304",
+     "slug": "fx-b37d928b87",
+     "name": "Pororo",
+     "rank": 8,
+     "score": 53.2,
+     "previous_rank": 6
+    },
+    {
+     "id": "b41684bf-e7fb-5de6-9d89-769df85c5ff8",
+     "slug": "fx-6a350858df",
+     "name": "뜬뜬",
+     "rank": 9,
+     "score": 52.8,
+     "previous_rank": 12
+    },
+    {
+     "id": "ae6f8dd2-7184-5e78-8883-4d2b90368b4e",
+     "slug": "fx-f63b6f5d3c",
+     "name": "EBS Kids",
+     "rank": 10,
+     "score": 51.7,
+     "previous_rank": 13
+    },
+    {
+     "id": "6ac5bf90-888a-52cd-8ab4-52cb7e49c45b",
+     "slug": "fx-c2a02d1d2e",
+     "name": "김시선",
+     "rank": 11,
+     "score": 47.9,
+     "previous_rank": 14
+    },
+    {
+     "id": "5aaaba3b-9dc8-5bd1-9f63-c323290efd29",
+     "slug": "fx-18949c5729",
+     "name": "Hamzy (유튜브 채널)",
+     "rank": 12,
+     "score": 47.2,
+     "previous_rank": null
+    },
+    {
+     "id": "04682797-d5dc-5d4e-a198-73e33c90bffa",
+     "slug": "fx-df11102122",
+     "name": "침착맨",
+     "rank": 13,
+     "score": 46.7,
+     "previous_rank": 10
+    },
+    {
+     "id": "e81ea144-4f54-5b37-b390-761ceddab9ad",
+     "slug": "fx-cba6be1131",
+     "name": "hahaha",
+     "rank": 14,
+     "score": 44.4,
+     "previous_rank": 8
+    },
+    {
+     "id": "b667dca3-d5a9-5983-ac44-738ece191102",
+     "slug": "fx-8e6e0b46e1",
+     "name": "GONGSAM TABLE",
+     "rank": 15,
+     "score": 43.7,
+     "previous_rank": 18
+    }
+   ]
+  },
+  "GET /categories/services-logistics-courier/matrix": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "services-logistics-courier",
+    "name_ko": "택배 및 퀵서비스",
+    "name_en": "Parcel & Quick Delivery",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "window": {
+    "from_week": "2026-11-22",
+    "to_week": "2026-12-13"
+   },
+   "surfaces": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "ChatGPT",
+     "role": "scored",
+     "weight": 0.25
+    },
+    {
+     "model_id": "naver/ai-briefing",
+     "name": "네이버 AI 브리핑",
+     "role": "scored",
+     "weight": 0.23
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude",
+     "role": "scored",
+     "weight": 0.19
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini",
+     "role": "scored",
+     "weight": 0.16
+    },
+    {
+     "model_id": "google/ai-overviews",
+     "name": "구글 AI 개요",
+     "role": "scored",
+     "weight": 0.09
+    },
+    {
+     "model_id": "naver/ai-tab",
+     "name": "네이버 AI탭",
+     "role": "scored",
+     "weight": 0.08
+    }
+   ],
+   "rows": [
+    {
+     "id": "8bb9186b-ce95-51fe-b6f8-90663ce5b628",
+     "slug": "fx-a3a4dd54ad",
+     "name": "CJ대한통운",
+     "rank": 1,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 12
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 16
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 21
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 20
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 19
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 14
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 102
+     }
+    },
+    {
+     "id": "896dcf35-9a78-56ce-9549-f7c3a50af94b",
+     "slug": "fx-e8510bbdf2",
+     "name": "우체국 소포",
+     "rank": 2,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 6
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 10
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 14
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 18
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 16
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 9
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 73
+     }
+    },
+    {
+     "id": "ef0b5b7e-fc3d-501d-a26a-b2afb7eb2477",
+     "slug": "fx-0d1a3c641f",
+     "name": "롯데택배",
+     "rank": 3,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 7
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 8
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 16
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 14
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 13
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 12
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 70
+     }
+    },
+    {
+     "id": "1830983b-a3b4-599d-a5dc-f96377e5263d",
+     "slug": "fx-56a3547f5d",
+     "name": "한진택배",
+     "rank": 4,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 8
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 8
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 16
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 10
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 11
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 13
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 66
+     }
+    },
+    {
+     "id": "bc7c6a1b-86f7-57fd-8e12-9a71446b7f1b",
+     "slug": "fx-592c5a2663",
+     "name": "CU",
+     "rank": 5,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 5
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 9
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 10
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 9
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 3
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 39
+     }
+    },
+    {
+     "id": "94518f50-2107-5bae-8851-9fa51f487f18",
+     "slug": "fx-83ecbae7f0",
+     "name": "GS25",
+     "rank": 6,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 11
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 9
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 9
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 3
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 39
+     }
+    },
+    {
+     "id": "08952e20-e878-5ddc-833b-74297dc379d9",
+     "slug": "fx-ca2e9317de",
+     "name": "경동택배",
+     "rank": 7,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 7
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 6
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 5
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 29
+     }
+    },
+    {
+     "id": "5a9ca25d-72af-5226-af29-28ca7c6dd0ea",
+     "slug": "fx-7c0e5991a6",
+     "name": "우체국",
+     "rank": 8,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 6
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 7
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 7
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 26
+     }
+    },
+    {
+     "id": "27b63301-097b-554a-9198-3ad14c524884",
+     "slug": "fx-323fde66e3",
+     "name": "로젠택배",
+     "rank": 9,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 2
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 14
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 7
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 10
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 5
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 38
+     }
+    },
+    {
+     "id": "e00d3d4e-f853-5175-a907-43efc8bae6ba",
+     "slug": "fx-3a5de1f769",
+     "name": "페덱스",
+     "rank": 10,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 5
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 4
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 24
+     }
+    },
+    {
+     "id": "bc712bf6-9e47-5c2e-95e0-bfc03929058f",
+     "slug": "fx-d4ade74cd2",
+     "name": "한진",
+     "rank": 11,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 5
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 5
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 2
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 22
+     }
+    },
+    {
+     "id": "973cf2c8-3f70-522f-b926-7e12c130f3ce",
+     "slug": "fx-2aa4d87a52",
+     "name": "UPS",
+     "rank": 12,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 5
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 4
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 23
+     }
+    },
+    {
+     "id": "caf98702-bc93-5b03-aa81-4ca368193e54",
+     "slug": "fx-663319b763",
+     "name": "DHL",
+     "rank": 13,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 1
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 2
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 5
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 4
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 19
+     }
+    },
+    {
+     "id": "78132a04-dfb4-5825-be20-675c08bb6944",
+     "slug": "fx-d887bcbc09",
+     "name": "홈픽",
+     "rank": 14,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 8
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 1
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 2
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 4
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 15
+     }
+    },
+    {
+     "id": "82aa9ff0-a2bf-5821-a92e-4efd126b463d",
+     "slug": "fx-d4b576720b",
+     "name": "롯데글로벌로지스",
+     "rank": 15,
+     "pinned": false,
+     "cells": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "trials": 32,
+       "mentions": 4
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "trials": 32,
+       "mentions": 3
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "trials": 32,
+       "mentions": 3
+      }
+     ],
+     "total": {
+      "trials": 192,
+      "mentions": 20
+     }
+    }
+   ]
+  },
+  "GET /categories/services-logistics-courier/rankings": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "services-logistics-courier",
+    "name_ko": "택배 및 퀵서비스",
+    "name_en": "Parcel & Quick Delivery",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "week_start": "2026-12-13",
+   "previous_week": "2026-12-06",
+   "methodology_version": "7.1",
+   "total": 115,
+   "offset": 0,
+   "rankings": [
+    {
+     "id": "8bb9186b-ce95-51fe-b6f8-90663ce5b628",
+     "slug": "fx-a3a4dd54ad",
+     "name": "CJ대한통운",
+     "rank": 1,
+     "score": 314.5,
+     "previous_rank": 1
+    },
+    {
+     "id": "896dcf35-9a78-56ce-9549-f7c3a50af94b",
+     "slug": "fx-e8510bbdf2",
+     "name": "우체국 소포",
+     "rank": 2,
+     "score": 234.2,
+     "previous_rank": 2
+    },
+    {
+     "id": "ef0b5b7e-fc3d-501d-a26a-b2afb7eb2477",
+     "slug": "fx-0d1a3c641f",
+     "name": "롯데택배",
+     "rank": 3,
+     "score": 194.2,
+     "previous_rank": 3
+    },
+    {
+     "id": "1830983b-a3b4-599d-a5dc-f96377e5263d",
+     "slug": "fx-56a3547f5d",
+     "name": "한진택배",
+     "rank": 4,
+     "score": 178.8,
+     "previous_rank": 4
+    },
+    {
+     "id": "bc7c6a1b-86f7-57fd-8e12-9a71446b7f1b",
+     "slug": "fx-592c5a2663",
+     "name": "CU",
+     "rank": 5,
+     "score": 124.2,
+     "previous_rank": 5
+    },
+    {
+     "id": "94518f50-2107-5bae-8851-9fa51f487f18",
+     "slug": "fx-83ecbae7f0",
+     "name": "GS25",
+     "rank": 6,
+     "score": 108.5,
+     "previous_rank": 6
+    },
+    {
+     "id": "08952e20-e878-5ddc-833b-74297dc379d9",
+     "slug": "fx-ca2e9317de",
+     "name": "경동택배",
+     "rank": 7,
+     "score": 87.7,
+     "previous_rank": 7
+    },
+    {
+     "id": "5a9ca25d-72af-5226-af29-28ca7c6dd0ea",
+     "slug": "fx-7c0e5991a6",
+     "name": "우체국",
+     "rank": 8,
+     "score": 82.6,
+     "previous_rank": 10
+    },
+    {
+     "id": "27b63301-097b-554a-9198-3ad14c524884",
+     "slug": "fx-323fde66e3",
+     "name": "로젠택배",
+     "rank": 9,
+     "score": 81.3,
+     "previous_rank": 8
+    },
+    {
+     "id": "e00d3d4e-f853-5175-a907-43efc8bae6ba",
+     "slug": "fx-3a5de1f769",
+     "name": "페덱스",
+     "rank": 10,
+     "score": 66.5,
+     "previous_rank": 11
+    },
+    {
+     "id": "bc712bf6-9e47-5c2e-95e0-bfc03929058f",
+     "slug": "fx-d4ade74cd2",
+     "name": "한진",
+     "rank": 11,
+     "score": 63.9,
+     "previous_rank": 9
+    },
+    {
+     "id": "973cf2c8-3f70-522f-b926-7e12c130f3ce",
+     "slug": "fx-2aa4d87a52",
+     "name": "UPS",
+     "rank": 12,
+     "score": 57.0,
+     "previous_rank": 14
+    },
+    {
+     "id": "caf98702-bc93-5b03-aa81-4ca368193e54",
+     "slug": "fx-663319b763",
+     "name": "DHL",
+     "rank": 13,
+     "score": 56.4,
+     "previous_rank": 13
+    },
+    {
+     "id": "78132a04-dfb4-5825-be20-675c08bb6944",
+     "slug": "fx-d887bcbc09",
+     "name": "홈픽",
+     "rank": 14,
+     "score": 55.5,
+     "previous_rank": null
+    },
+    {
+     "id": "82aa9ff0-a2bf-5821-a92e-4efd126b463d",
+     "slug": "fx-d4b576720b",
+     "name": "롯데글로벌로지스",
+     "rank": 15,
+     "score": 55.1,
+     "previous_rank": 12
+    }
+   ]
+  },
+  "GET /categories": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "total": 34,
+   "categories": [
+    {
+     "key": "software-entertainment-videostreaming",
+     "name_ko": "영상 스트리밍 앱",
+     "name_en": "Video Streaming Apps",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 7,
+     "regional_questions": 0,
+     "brands": 98,
+     "leaders": [
+      {
+       "id": "29dc91e3-70d2-5b5e-848a-fad953f2a777",
+       "slug": "fx-c2e3a18812",
+       "name": "넷플릭스",
+       "score": 442.9
+      },
+      {
+       "id": "0fe2a010-d2e9-5e59-b1bc-73f61cfa8b1b",
+       "slug": "fx-ecd607aa56",
+       "name": "TVING",
+       "score": 407.2
+      },
+      {
+       "id": "0074a5ec-53d3-597a-9892-2e60d1f89aed",
+       "slug": "fx-31c2790000",
+       "name": "쿠팡플레이",
+       "score": 340.6
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "software-social-dating",
+     "name_ko": "데이팅 앱",
+     "name_en": "Dating Apps",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 6,
+     "regional_questions": 0,
+     "brands": 84,
+     "leaders": [
+      {
+       "id": "6e6eb462-1de1-522e-afbe-410aa549c88c",
+       "slug": "fx-8508f851c7",
+       "name": "Tinder",
+       "score": 303.2
+      },
+      {
+       "id": "cf57f21c-e919-56d3-889f-46d7722ea316",
+       "slug": "fx-b09ffe1d19",
+       "name": "범블",
+       "score": 192.8
+      },
+      {
+       "id": "540281a4-1df6-56e2-8908-311a93c99b2b",
+       "slug": "fx-e0f93b652c",
+       "name": "스카이피플",
+       "score": 177.2
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "content-youtube",
+     "name_ko": "유튜브 채널",
+     "name_en": "YouTube Channels",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 7,
+     "regional_questions": 0,
+     "brands": 454,
+     "leaders": [
+      {
+       "id": "4e9cb22c-9ae1-588e-8f4f-10a9e357ef23",
+       "slug": "fx-e898240bdd",
+       "name": "숏박스",
+       "score": 68.8
+      },
+      {
+       "id": "44154acb-3708-5593-bc5f-6cae68caa1fd",
+       "slug": "fx-af975f4bfd",
+       "name": "피식대학",
+       "score": 67.8
+      },
+      {
+       "id": "0a9a9b4e-3800-549d-8082-edaa2f20c710",
+       "slug": "fx-83e1ce6635",
+       "name": "쯔양 (유튜브 채널)",
+       "score": 63.9
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "services-logistics-courier",
+     "name_ko": "택배 및 퀵서비스",
+     "name_en": "Parcel & Quick Delivery",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 8,
+     "regional_questions": 0,
+     "brands": 115,
+     "leaders": [
+      {
+       "id": "8bb9186b-ce95-51fe-b6f8-90663ce5b628",
+       "slug": "fx-a3a4dd54ad",
+       "name": "CJ대한통운",
+       "score": 314.5
+      },
+      {
+       "id": "896dcf35-9a78-56ce-9549-f7c3a50af94b",
+       "slug": "fx-e8510bbdf2",
+       "name": "우체국 소포",
+       "score": 234.2
+      },
+      {
+       "id": "ef0b5b7e-fc3d-501d-a26a-b2afb7eb2477",
+       "slug": "fx-0d1a3c641f",
+       "name": "롯데택배",
+       "score": 194.2
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "products-baby-nursery",
+     "name_ko": "유아 가구 및 아기침대 제품",
+     "name_en": "Baby Furniture & Cribs",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "fb9dc8f4-b189-59f9-96b3-c2af157a794f",
+       "slug": "fx-6b2b849694",
+       "name": "꿈비",
+       "score": null
+      },
+      {
+       "id": "c5ba5d6c-b376-52b7-b09f-5e043bcce39b",
+       "slug": "fx-23772d67e0",
+       "name": "도노도노",
+       "score": null
+      },
+      {
+       "id": "143ecdd2-d557-5379-8eff-5b028e99f3e4",
+       "slug": "fx-774ec9e178",
+       "name": "이케아",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "services-restaurant-brands",
+     "name_ko": "외식 프랜차이즈",
+     "name_en": "Restaurant Franchises",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "8dd8cb3d-a806-520e-b6fc-75aebc766d8c",
+       "slug": "fx-004198f29c",
+       "name": "맘스터치",
+       "score": null
+      },
+      {
+       "id": "1437afe1-1a7a-5751-81c2-d8dcc478e1cd",
+       "slug": "fx-ddb0710439",
+       "name": "버거킹",
+       "score": null
+      },
+      {
+       "id": "4cb540dd-d586-5bcc-9f91-fe13aad2c3b9",
+       "slug": "fx-089b62e31c",
+       "name": "동대문 엽기떡볶이",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "content-webnovels",
+     "name_ko": "웹소설",
+     "name_en": "Web Novels",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "e15ddd64-3d53-5696-b70e-c918d0328191",
+       "slug": "fx-a27301319b",
+       "name": "전지적 독자 시점 (웹소설)",
+       "score": null
+      },
+      {
+       "id": "4c2b78d7-b913-53cc-8edd-c91548b2dae4",
+       "slug": "fx-5df6ab233e",
+       "name": "화산귀환 (웹소설)",
+       "score": null
+      },
+      {
+       "id": "8a8d10c6-bbcb-5ea2-89a3-cb43b2565538",
+       "slug": "fx-2509dfc955",
+       "name": "재혼 황후",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "content-music-country",
+     "name_ko": "컨트리 아티스트",
+     "name_en": "Country Artists",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "f6f81f5b-9134-5168-b923-d1801ceec3ba",
+       "slug": "fx-6b7c371554",
+       "name": "Johnny Cash",
+       "score": null
+      },
+      {
+       "id": "20c719e4-0bb3-51c1-a6e8-936d96a94d67",
+       "slug": "fx-3e5b451a65",
+       "name": "Dolly Parton",
+       "score": null
+      },
+      {
+       "id": "282e6013-0fa6-559d-9ec9-d95a4a6ef98d",
+       "slug": "fx-d414e4cf2a",
+       "name": "Shania Twain",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "places-realestate",
+     "name_ko": "동네 및 주거 지역",
+     "name_en": "Neighborhoods & Areas",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "5c79a4d1-1bc1-5049-a1d8-151ca52039d8",
+       "slug": "fx-44ca58740f",
+       "name": "신림",
+       "score": null
+      },
+      {
+       "id": "4381eca6-6f8a-50c7-8b7c-a787401b3edf",
+       "slug": "fx-3b73cff22c",
+       "name": "세종시",
+       "score": null
+      },
+      {
+       "id": "d99b5959-4c04-5f1c-af70-3924cb552d4b",
+       "slug": "fx-4c5b127bab",
+       "name": "송파구",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "orgs-education",
+     "name_ko": "교육 기관",
+     "name_en": "Educational Institutions",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "a26d3511-d199-5c48-a3d6-de807f4c9e02",
+       "slug": "fx-83126ce6f7",
+       "name": "서울대학교",
+       "score": null
+      },
+      {
+       "id": "de7df924-3d07-5d31-972d-5dc34ac052cd",
+       "slug": "fx-c509d0df9e",
+       "name": "연세대",
+       "score": null
+      },
+      {
+       "id": "183b17df-2aea-5cf8-820f-b0a84761080e",
+       "slug": "fx-a59b93e3d2",
+       "name": "성균관대",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "events-gaming",
+     "name_ko": "게임 이벤트",
+     "name_en": "Gaming Events",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "aebd5758-d71b-5613-848c-9ee88c1b03a3",
+       "slug": "fx-17cb6a7998",
+       "name": "지스타",
+       "score": null
+      },
+      {
+       "id": "e0b18721-6977-50a1-85b6-e58ac10a9a74",
+       "slug": "fx-476bdb6cda",
+       "name": "gamescom",
+       "score": null
+      },
+      {
+       "id": "7a448342-68ad-5c80-9f19-6e7bfa935ac9",
+       "slug": "fx-595c9bd5b5",
+       "name": "AGF",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "animals-wildlife",
+     "name_ko": "야생 동물",
+     "name_en": "Wildlife",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "cbad0bd7-14bf-5f98-829f-e22db56e1c97",
+       "slug": "fx-06ea890bb9",
+       "name": "바키타",
+       "score": null
+      },
+      {
+       "id": "09ecfe15-6a58-50ed-a26a-d903cb221c00",
+       "slug": "fx-81a116a3bc",
+       "name": "자바 코뿔소",
+       "score": null
+      },
+      {
+       "id": "e5ab763a-81e1-5551-b6d4-286e237c2e3e",
+       "slug": "fx-33f23b582b",
+       "name": "북부흰코뿔소",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "digital-crypto",
+     "name_ko": "암호화폐",
+     "name_en": "Cryptocurrencies",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "0a3d2965-3ca8-5b8a-8086-50e8ce69a00b",
+       "slug": "fx-d1c87e851a",
+       "name": "이더리움",
+       "score": null
+      },
+      {
+       "id": "2d3a3504-e57e-597c-96d1-dcb1701bb358",
+       "slug": "fx-1ea64c2721",
+       "name": "비트코인",
+       "score": null
+      },
+      {
+       "id": "c54feb19-a372-5033-94bb-ddadbea3602f",
+       "slug": "fx-a588962256",
+       "name": "Solana",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "concepts-career",
+     "name_ko": "커리어 및 직무 개발",
+     "name_en": "Career Development",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "80ccbefd-f3d0-5b9e-b3b9-27750ef88ada",
+       "slug": "fx-5217948f37",
+       "name": "홀랜드의 직업적성 이론",
+       "score": null
+      },
+      {
+       "id": "ce5dda3d-0347-5489-b449-a9d2f9e8f54c",
+       "slug": "fx-789f8db5bb",
+       "name": "계획된 우연 이론",
+       "score": null
+      },
+      {
+       "id": "dd209a75-4c4a-5036-a208-5a8da98c1bc3",
+       "slug": "fx-77b92de518",
+       "name": "수퍼의 전생애 진로발달 이론",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "activities-learning",
+     "name_ko": "학습 및 스킬 개발",
+     "name_en": "Learning & Skills",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "298df312-57c2-5535-bf7f-69bdd738b3f2",
+       "slug": "fx-da8e57cb01",
+       "name": "Python",
+       "score": null
+      },
+      {
+       "id": "78d18360-e98b-52d1-8d26-dc078a4f9524",
+       "slug": "fx-d26aa632ee",
+       "name": "요양보호사",
+       "score": null
+      },
+      {
+       "id": "159dec31-ea1f-5897-98a8-0abc360eb20b",
+       "slug": "fx-1af921d754",
+       "name": "전기기능사",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "products-baby-safety",
+     "name_ko": "베이비 모니터 및 안전용품",
+     "name_en": "Baby Monitors & Safety",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "99c1b781-085a-5e7e-8c23-47258baea254",
+       "slug": "fx-3b7f8edaa7",
+       "name": "아가드",
+       "score": null
+      },
+      {
+       "id": "f0370595-a0c0-591a-86e8-b323ae342763",
+       "slug": "fx-fdd268223c",
+       "name": "TP-Link Tapo C210",
+       "score": null
+      },
+      {
+       "id": "b76a85f6-880a-57d4-91ed-78d9564422a7",
+       "slug": "fx-1206472f53",
+       "name": "TP-Link Tapo C225",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "services-logistics-storage",
+     "name_ko": "셀프스토리지 및 짐보관",
+     "name_en": "Self Storage",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "754b54aa-05f7-5369-b380-9997366bd382",
+       "slug": "fx-9b21d77acb",
+       "name": "미니창고 다락",
+       "score": null
+      },
+      {
+       "id": "19c4dd1d-5c64-500c-8e84-5a941f1c17e8",
+       "slug": "fx-e5ca326518",
+       "name": "편안창고",
+       "score": null
+      },
+      {
+       "id": "5bd4b4dc-7e49-56be-b552-9895a7cfdd07",
+       "slug": "fx-93d04fbcbb",
+       "name": "스토어허브",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "content-music-world",
+     "name_ko": "월드 및 전통음악 아티스트",
+     "name_en": "World Music Artists",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "04511c26-4249-5a0f-84f9-ca8c72d5276a",
+       "slug": "fx-dd1a8a045d",
+       "name": "서도밴드",
+       "score": null
+      },
+      {
+       "id": "e2962bca-7bd3-5929-856c-75eb14b50258",
+       "slug": "fx-9d3090c48e",
+       "name": "라비 샹카르",
+       "score": null
+      },
+      {
+       "id": "22ab818f-e780-53bd-8253-228622da1ad0",
+       "slug": "fx-1c994f256c",
+       "name": "유수 은두르",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "places-golf-courses",
+     "name_ko": "골프장",
+     "name_en": "Golf Courses",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "7bbd7034-4b8a-5a5f-ac46-582f1e1addac",
+       "slug": "fx-6e715e9c5c",
+       "name": "드림파크 CC",
+       "score": null
+      },
+      {
+       "id": "46df76ce-2565-56e0-9aa7-d5c78eb1f5a7",
+       "slug": "fx-a4dbd14fa2",
+       "name": "잭니클라우스골프클럽코리아",
+       "score": null
+      },
+      {
+       "id": "5e418a41-388e-5482-b9d1-3cb767b6f826",
+       "slug": "fx-a7e41ffc8c",
+       "name": "사우스케이프 오너스클럽",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "orgs-government",
+     "name_ko": "정부 및 공공 부문",
+     "name_en": "Government & Public Sector",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "7aa14db6-2ee2-5e8d-86db-d70d5064136d",
+       "slug": "fx-947314ce8a",
+       "name": "한국가스공사",
+       "score": null
+      },
+      {
+       "id": "1517a964-e471-5239-aafc-e4313331944d",
+       "slug": "fx-41977557fa",
+       "name": "인천국제공항공사",
+       "score": null
+      },
+      {
+       "id": "880fdd44-0484-50c9-9d54-69df9a757eb9",
+       "slug": "fx-604f8f6f43",
+       "name": "한국수력원자력",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "events-life",
+     "name_ko": "라이프 이벤트 및 경험",
+     "name_en": "Life Events & Experiences",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "5f91baba-5894-5de6-93b7-404ef569ab4e",
+       "slug": "fx-2a5c27ab34",
+       "name": "패러글라이딩",
+       "score": null
+      },
+      {
+       "id": "cc5f94ed-2c8b-575d-8140-94b81ed103f4",
+       "slug": "fx-54744ce4f3",
+       "name": "Skydiving",
+       "score": null
+      },
+      {
+       "id": "cd54795e-e95d-5349-8576-4fa3131ba7b4",
+       "slug": "fx-1bd2fdc2cd",
+       "name": "부여 열기구 자유비행",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "animals-plants",
+     "name_ko": "식물 및 가드닝",
+     "name_en": "Plants & Gardening",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "6cde0f82-1ee5-5c53-aeea-477008a96a15",
+       "slug": "fx-0d81902d10",
+       "name": "산세베리아",
+       "score": null
+      },
+      {
+       "id": "242fcec2-f961-5ba3-bb52-f08fb78c2b98",
+       "slug": "fx-fe1731c0c4",
+       "name": "스투키",
+       "score": null
+      },
+      {
+       "id": "e5a5c44a-e36e-5a60-8bc2-8cd91a052726",
+       "slug": "fx-f70a437851",
+       "name": "금전수",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "digital-nfts",
+     "name_ko": "NFT 및 디지털 수집품",
+     "name_en": "NFTs & Digital Collectibles",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "43594b66-507c-5f4a-be46-a594c19934e9",
+       "slug": "fx-4eefa546b0",
+       "name": "CryptoPunks",
+       "score": null
+      },
+      {
+       "id": "63c0c286-edf5-5e97-8c7e-d736713e149a",
+       "slug": "fx-c594f57e7f",
+       "name": "Bored Ape Yacht Club",
+       "score": null
+      },
+      {
+       "id": "18e24500-0ba9-5c75-8b54-4ee5b87c59f0",
+       "slug": "fx-2b3f2bcf1e",
+       "name": "OpenSea",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "concepts-languages",
+     "name_ko": "언어",
+     "name_en": "Languages",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "be436aba-a9c9-5cb0-8a88-fb81d6a08537",
+       "slug": "fx-79d68a2469",
+       "name": "일본어",
+       "score": null
+      },
+      {
+       "id": "1edf17da-fe6a-5902-a609-2d382f07b86c",
+       "slug": "fx-9396478d81",
+       "name": "스페인어",
+       "score": null
+      },
+      {
+       "id": "2fbc99a9-447d-58d5-9819-458ca35a5783",
+       "slug": "fx-2a978ef158",
+       "name": "영어",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "activities-social",
+     "name_ko": "사교 활동",
+     "name_en": "Social Activities",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "5b5b71ac-3f80-541f-840e-5983791996db",
+       "slug": "fx-7b5856b0d9",
+       "name": "보드게임 카페",
+       "score": null
+      },
+      {
+       "id": "c12800b6-3650-5899-a1e0-35a0556ef122",
+       "slug": "fx-cf5fb0e1d4",
+       "name": "방탈출",
+       "score": null
+      },
+      {
+       "id": "eae07557-9dbc-5445-849a-0a81620d40fe",
+       "slug": "fx-c02a5af72a",
+       "name": "도예",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "products-baby-clothing",
+     "name_ko": "유아동 의류",
+     "name_en": "Kids' Clothing",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "79eb1d3e-2064-5ffd-8fea-dd615a78bd5b",
+       "slug": "fx-fc1990c859",
+       "name": "탑텐키즈",
+       "score": null
+      },
+      {
+       "id": "9f7de00c-05d5-5a2a-915f-e2109bff25e7",
+       "slug": "fx-0e93af9783",
+       "name": "모이몰른",
+       "score": null
+      },
+      {
+       "id": "680ef010-409d-5c48-b5bb-74f6a7ec3abd",
+       "slug": "fx-1591e29493",
+       "name": "아가방",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "software-social-video",
+     "name_ko": "화상 회의 도구",
+     "name_en": "Video Conferencing Tools",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "06a86ee6-c8b1-5dc5-a672-e651694b6658",
+       "slug": "fx-9c092045a2",
+       "name": "Google Meet",
+       "score": null
+      },
+      {
+       "id": "4538f1f4-3dcc-552a-98c5-4f349f7a85dd",
+       "slug": "fx-53c971273c",
+       "name": "Zoom",
+       "score": null
+      },
+      {
+       "id": "a861b996-7b4f-5e69-9fd9-d360995687e2",
+       "slug": "fx-1d0bf8d85b",
+       "name": "Microsoft Teams",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "content-tv-docseries",
+     "name_ko": "다큐멘터리 시리즈",
+     "name_en": "Documentary Series",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "eeb7f306-806a-576a-8d58-97f464809865",
+       "slug": "fx-849bcdffab",
+       "name": "플래닛 어스",
+       "score": null
+      },
+      {
+       "id": "1490edf1-75a2-57c7-abf0-9073acb8020c",
+       "slug": "fx-0ff947de81",
+       "name": "플래닛 어스 2",
+       "score": null
+      },
+      {
+       "id": "c982108c-9508-5b09-9d70-0379fb1b6770",
+       "slug": "fx-4779f8373f",
+       "name": "KBS 〈인사이트 아시아 - 차마고도〉",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "people-business",
+     "name_ko": "비즈니스 & 창업 인물",
+     "name_en": "Business & Entrepreneurship People",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "5f3cfa76-6116-5d5c-8cc9-3897b622c4ce",
+       "slug": "fx-04278ded4d",
+       "name": "엘론 머스크",
+       "score": null
+      },
+      {
+       "id": "f776bf6c-64ed-5563-af6f-956584b20d31",
+       "slug": "fx-4f65d50ee8",
+       "name": "젠슨 황",
+       "score": null
+      },
+      {
+       "id": "1fdaa980-5887-52c8-8119-404ffdcfb2d4",
+       "slug": "fx-3c2e12f9e8",
+       "name": "정주영",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "places-travel-islands",
+     "name_ko": "섬",
+     "name_en": "Islands",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "4240ccf7-958a-55e2-930b-574861fd4cc0",
+       "slug": "fx-51ca02b5dc",
+       "name": "제주",
+       "score": null
+      },
+      {
+       "id": "cc20409c-2d31-5eae-b5f1-543ae16edf02",
+       "slug": "fx-b47fd2044b",
+       "name": "울릉도",
+       "score": null
+      },
+      {
+       "id": "33edc939-8d0b-5e30-8514-858d2ae016fd",
+       "slug": "fx-857c9020da",
+       "name": "몰디브",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "orgs-nonprofit",
+     "name_ko": "비영리 및 NGO",
+     "name_en": "Non-Profit & NGOs",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "e6c091b4-4ca2-5c85-a556-b3a8de27f661",
+       "slug": "fx-9db616cd0a",
+       "name": "초록우산",
+       "score": null
+      },
+      {
+       "id": "2c1cdc5b-edb4-5b3e-bfc3-a47b6eba47c4",
+       "slug": "fx-dacb871762",
+       "name": "굿네이버스 인터내셔날",
+       "score": null
+      },
+      {
+       "id": "9af873ad-bfa7-54a1-b100-7bb9df78c2fa",
+       "slug": "fx-5cfd90a269",
+       "name": "World Vision",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "animals-pets",
+     "name_ko": "기타 반려동물",
+     "name_en": "Other Pets",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "093a84fb-54a2-5ee2-b138-ea2be9eceda8",
+       "slug": "fx-2d2c2537e8",
+       "name": "구피",
+       "score": null
+      },
+      {
+       "id": "e6a1667a-cb7b-502f-a782-61f866bf877d",
+       "slug": "fx-fe16b2de7b",
+       "name": "사랑앵무",
+       "score": null
+      },
+      {
+       "id": "2708119c-de51-5969-9a93-4cf4fa0dfc70",
+       "slug": "fx-8e85885b7f",
+       "name": "코카틸",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "products-food-dairy",
+     "name_ko": "유제품 및 식물성 대체품",
+     "name_en": "Dairy & Plant-Based Alternatives",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "f1eda596-1ef9-5314-94f2-df5d0a744807",
+       "slug": "fx-27a5c4a49e",
+       "name": "서울우유 브랜드",
+       "score": null
+      },
+      {
+       "id": "7b3f8131-abed-56c5-8c64-237ba376d044",
+       "slug": "fx-cce58f8b9a",
+       "name": "매일유업",
+       "score": null
+      },
+      {
+       "id": "2ea05284-b4f5-5b55-9e26-86f07c14da55",
+       "slug": "fx-743e199da9",
+       "name": "그릭데이 시그니처 그릭요거트",
+       "score": null
+      }
+     ],
+     "match": null
+    },
+    {
+     "key": "services-care-babysitting",
+     "name_ko": "베이비시터 서비스",
+     "name_en": "Babysitting Services",
+     "level": 3,
+     "geo_mode": "country",
+     "parent_key": null,
+     "questions": 0,
+     "regional_questions": 0,
+     "brands": 0,
+     "leaders": [
+      {
+       "id": "d9239de3-4ab3-58e0-ad17-5e4b264c26df",
+       "slug": "fx-b9891212d0",
+       "name": "맘시터 (Mom-sitter)",
+       "score": null
+      },
+      {
+       "id": "76c28066-58ae-5a08-b2dd-b9871ef284e1",
+       "slug": "fx-86767f6f77",
+       "name": "아이돌봄서비스",
+       "score": null
+      },
+      {
+       "id": "8d83c4f0-1fd0-5203-865c-9e7b2a82323d",
+       "slug": "fx-c6846df5da",
+       "name": "시터넷",
+       "score": null
+      }
+     ],
+     "match": null
+    }
+   ]
+  },
+  "GET /categories/software-entertainment-videostreaming/citations": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "software-entertainment-videostreaming",
+    "name_ko": "영상 스트리밍 앱",
+    "name_en": "Video Streaming Apps",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "week_start": "2026-12-13",
+   "weeks": [
+    "2026-12-13"
+   ],
+   "answers": [],
+   "types": [
+    {
+     "type": "other",
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 2,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 4,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 5,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 3,
+       "questions": 1,
+       "answers": 1
+      }
+     ]
+    },
+    {
+     "type": "reference",
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ]
+    },
+    {
+     "type": "portal",
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 2,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      }
+     ]
+    },
+    {
+     "type": "community",
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ]
+    }
+   ],
+   "domains": [
+    {
+     "domain": "help.netflix.com",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "play.coupang.com",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "genrank.com",
+     "type": "other",
+     "responses": 2,
+     "questions": 1,
+     "models": 2,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "ko.androidayuda.com",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "tunesbank.com",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "drfone.wondershare.kr",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "runfreetools.com",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "newszii.com",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "theappaudit.com",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "getfree.app",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "highspeedoptions.com",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "wiseapp.co.kr",
+     "type": "reference",
+     "responses": 2,
+     "questions": 1,
+     "models": 2,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "forbeskorea.co.kr",
+     "type": "media",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "the-speech.tistory.com",
+     "type": "portal",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "origin-news.appstory.co.kr",
+     "type": "media",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "bigo.tv",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "clien.net",
+     "type": "community",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "filmora.wondershare.kr",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "daylongs.com",
+     "type": "other",
+     "responses": 1,
+     "questions": 1,
+     "models": 1,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      }
+     ],
+     "urls": []
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "responses": 4,
+     "questions": 1,
+     "models": 3,
+     "by_model": [
+      {
+       "model_id": "openai/gpt-6-luna",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "naver/ai-briefing",
+       "responses": 2,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "anthropic/claude-haiku-5.5",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/gemini-3.5-flash-lite",
+       "responses": 0,
+       "questions": 0,
+       "answers": 0
+      },
+      {
+       "model_id": "google/ai-overviews",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      },
+      {
+       "model_id": "naver/ai-tab",
+       "responses": 1,
+       "questions": 1,
+       "answers": 1
+      }
+     ],
+     "urls": []
+    }
+   ]
+  },
+  "GET /categories/software-social-dating/citations": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "software-social-dating",
+    "name_ko": "데이팅 앱",
+    "name_en": "Dating Apps",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "week_start": null,
+   "weeks": [],
+   "answers": [],
+   "types": [],
+   "domains": []
+  },
+  "GET /categories/content-youtube/citations": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "content-youtube",
+    "name_ko": "유튜브 채널",
+    "name_en": "YouTube Channels",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "week_start": null,
+   "weeks": [],
+   "answers": [],
+   "types": [],
+   "domains": []
+  },
+  "GET /categories/services-logistics-courier/citations": {
+   "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.1",
+    "week_start": "2026-12-13",
+    "measured_at": "2026-12-19T03:00:00Z",
+    "generated_at": "2026-12-19T03:00:00Z"
+   },
+   "category": {
+    "key": "services-logistics-courier",
+    "name_ko": "택배 및 퀵서비스",
+    "name_en": "Parcel & Quick Delivery",
+    "level": 3,
+    "geo_mode": "country"
+   },
+   "week_start": null,
+   "weeks": [],
+   "answers": [],
+   "types": [],
+   "domains": []
+  }
+ }
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% block title %}AI 의견충돌 감지기{% endblock %} · GenRank.com</title>
+  <meta name="description" content="{% block description %}같은 질문에 6개 AI가 서로 다른 1위를 꼽은 카테고리만 모아, AI별 최다 언급 브랜드와 출처 차이를 한 화면에서 비교합니다. 데이터 출처: GenRank.com{% endblock %}">
+  <meta name="theme-color" content="#070b18">
+  <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="{{ url_for('home') }}" aria-label="AI 의견충돌 감지기 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M13 2 4.5 13.2h6L10.6 22 20 10.3h-6.4L13 2Z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-text">AI 의견충돌 <b>감지기</b></span>
+    </a>
+    <nav class="topnav" aria-label="메뉴">
+      <a href="{{ url_for('search') }}">카테고리 찾기</a>
+      <a href="{{ url_for('about') }}">소개</a>
+    </nav>
+  </header>
+
+  <main class="shell">
+    {% if is_fixture %}
+    <div class="banner banner-fixture" role="note">
+      <span class="banner-ico" aria-hidden="true">🔌</span>
+      <span><b>샘플 스냅샷 모드</b> — API 키 연결 전이라 2026-51주 공개 페이지에서 옮긴 4개 카테고리로 보여 드려요. <code>GENRANK_API_KEY</code>를 연결하면 GenRank.com API v2로 매주 자동 갱신됩니다.</span>
+    </div>
+    {% endif %}
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-foot">
+    <div class="foot-source">
+      <span class="src-pill">출처: GenRank.com</span>
+      {% if fixture_meta and fixture_meta.week_start %}
+      <span class="foot-week">측정 주 {{ fixture_meta.week_label or '' }} · {{ fixture_meta.edition_date or fixture_meta.week_start }} 에디션</span>
+      {% endif %}
+    </div>
+    <p class="foot-links">
+      <a href="https://www.genrank.com/ko-kr" target="_blank" rel="noopener">GenRank.com</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.genrank.com/ko-kr/contest" target="_blank" rel="noopener">공모전</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.genrank.com/ko-kr/data/api" target="_blank" rel="noopener">API 문서</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.genrank.com/methodology" target="_blank" rel="noopener">방법론</a>
+    </p>
+    <p class="foot-note">AI가 추천한 순위는 품질·판매 순위가 아닙니다. 이 서비스는 GenRank.com 개발·영상 공모전 2027 출품작이며, GenRank.com이 운영하지 않습니다.</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+</html>

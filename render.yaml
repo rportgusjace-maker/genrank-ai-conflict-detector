@@ -1,0 +1,18 @@
+# Render Blueprint 예시 (저장소 루트가 이 app 폴더일 때)
+services:
+  - type: web
+    name: genrank-clash-detector
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.6"
+      - key: GENRANK_API_KEY
+        sync: false        # 대시보드에서 직접 입력 (저장소에 올리지 않음)
+      - key: GENRANK_MODE
+        value: auto
+      - key: GENRANK_SCAN_LIMIT
+        value: "40"

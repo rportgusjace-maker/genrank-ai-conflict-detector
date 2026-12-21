@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+data/cache/*
+!data/cache/.gitkeep
+data/collision-index.tmp
+*.tmp
+.pytest_cache/
+
+# 시연 영상(대용량) — 저장소에는 올리지 않음
+demo_video*.mp4

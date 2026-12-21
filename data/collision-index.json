@@ -1,0 +1,5590 @@
+{
+ "source": "GenRank.com",
+ "language": "ko",
+ "generated_at": "2026-12-21T10:27:45+09:00",
+ "week_start": "2026-12-20",
+ "week_label": "2026-52",
+ "methodology_version": "7.2",
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "window_label": "2026-49~2026-52 (2026-11-29~2026-12-20)",
+ "scanned": 34,
+ "skipped": [],
+ "errors": [],
+ "clashes": [
+  {
+   "key": "places-realestate",
+   "name": "동네 및 주거 지역",
+   "name_en": "Neighborhoods & Living Areas",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 83,
+    "level": "심한 충돌",
+    "has_clash": true,
+    "distinct": 6,
+    "n_surfaces": 6,
+    "agree_n": 1,
+    "agree_brand": "신림",
+    "groups": [
+     {
+      "brand": "신림",
+      "count": 1
+     },
+     {
+      "brand": "세종시",
+      "count": 1
+     },
+     {
+      "brand": "노원구",
+      "count": 1
+     },
+     {
+      "brand": "마포구",
+      "count": 1
+     },
+     {
+      "brand": "서초구",
+      "count": 1
+     },
+     {
+      "brand": "송파구",
+      "count": 1
+     }
+    ],
+    "summary": "GPT-6은 신림, 네이버 브리핑은 세종시, Claude는 노원구, Gemini는 마포구, 구글 AI 개요는 서초구, 네이버 AI탭은 송파구를 가장 많이 언급했어요.",
+    "tied_count": 3
+   },
+   "overall": {
+    "rank": 1,
+    "name": "세종시",
+    "score": 77.4,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "신림",
+     "max_mentions": 3,
+     "trials": 24,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "신림",
+       "mentions": 3
+      },
+      {
+       "name": "봉천",
+       "mentions": 3
+      }
+     ],
+     "share_pct": 12
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "세종시",
+     "max_mentions": 8,
+     "trials": 24,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "세종시",
+       "mentions": 8
+      },
+      {
+       "name": "서초구",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 33
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "노원구",
+     "max_mentions": 9,
+     "trials": 24,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "노원구",
+       "mentions": 9
+      },
+      {
+       "name": "은평구",
+       "mentions": 9
+      }
+     ],
+     "share_pct": 38
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "마포구",
+     "max_mentions": 12,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "마포구",
+       "mentions": 12
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "서초구",
+     "max_mentions": 9,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "서초구",
+       "mentions": 9
+      }
+     ],
+     "share_pct": 38
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "송파구",
+     "max_mentions": 5,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "송파구",
+       "mentions": 5
+      }
+     ],
+     "share_pct": 21
+    }
+   ],
+   "questions": 6,
+   "brands": 491,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "products-baby-nursery",
+   "name": "유아 가구 및 아기침대",
+   "name_en": "Nursery & Baby Furniture",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 67,
+    "level": "심한 충돌",
+    "has_clash": true,
+    "distinct": 5,
+    "n_surfaces": 6,
+    "agree_n": 2,
+    "agree_brand": "이케아",
+    "groups": [
+     {
+      "brand": "이케아",
+      "count": 2
+     },
+     {
+      "brand": "IKEA TROFAST Storage System",
+      "count": 1
+     },
+     {
+      "brand": "리안 드림콧",
+      "count": 1
+     },
+     {
+      "brand": "꿈비",
+      "count": 1
+     },
+     {
+      "brand": "도노도노",
+      "count": 1
+     }
+    ],
+    "summary": "2곳은 이케아, 네이버 브리핑은 IKEA TROFAST Storage System, Claude는 리안 드림콧, Gemini는 꿈비, 네이버 AI탭은 도노도노를 가장 많이 언급했어요.",
+    "tied_count": 1
+   },
+   "overall": {
+    "rank": 1,
+    "name": "도노도노",
+    "score": 104.8,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "이케아",
+     "max_mentions": 6,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "이케아",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 19
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "IKEA TROFAST Storage System",
+     "max_mentions": 6,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "IKEA TROFAST Storage System",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 19
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "리안 드림콧",
+     "max_mentions": 5,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "리안 드림콧",
+       "mentions": 5
+      }
+     ],
+     "share_pct": 16
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "꿈비",
+     "max_mentions": 12,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "꿈비",
+       "mentions": 12
+      }
+     ],
+     "share_pct": 38
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "이케아",
+     "max_mentions": 6,
+     "trials": 32,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "이케아",
+       "mentions": 6
+      },
+      {
+       "name": "일룸",
+       "mentions": 6
+      },
+      {
+       "name": "한샘",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 19
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "도노도노",
+     "max_mentions": 7,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "도노도노",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 22
+    }
+   ],
+   "questions": 8,
+   "brands": 553,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "places-golf-courses",
+   "name": "골프장",
+   "name_en": "Golf Courses",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 67,
+    "level": "심한 충돌",
+    "has_clash": true,
+    "distinct": 5,
+    "n_surfaces": 6,
+    "agree_n": 2,
+    "agree_brand": "드림파크 CC",
+    "groups": [
+     {
+      "brand": "드림파크 CC",
+      "count": 2
+     },
+     {
+      "brand": "잭니클라우스골프클럽코리아",
+      "count": 1
+     },
+     {
+      "brand": "사우스케이프 오너스클럽",
+      "count": 1
+     },
+     {
+      "brand": "오렌지듄스 영종GC",
+      "count": 1
+     },
+     {
+      "brand": "안성 포엘CC",
+      "count": 1
+     }
+    ],
+    "summary": "2곳은 드림파크 CC, GPT-6은 잭니클라우스골프클럽코리아, 네이버 브리핑은 사우스케이프 오너스클럽, Claude는 오렌지듄스 영종GC, 네이버 AI탭은 안성 포엘CC를 가장 많이 언급했어요.",
+    "tied_count": 4
+   },
+   "overall": {
+    "rank": 1,
+    "name": "드림파크 CC",
+    "score": 66.1,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "잭니클라우스골프클럽코리아",
+     "max_mentions": 3,
+     "trials": 20,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "잭니클라우스골프클럽코리아",
+       "mentions": 3
+      },
+      {
+       "name": "클럽나인브릿지",
+       "mentions": 3
+      },
+      {
+       "name": "파인비치 골프링크스",
+       "mentions": 3
+      },
+      {
+       "name": "써닝포인트 CC",
+       "mentions": 3
+      }
+     ],
+     "share_pct": 15
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "사우스케이프 오너스클럽",
+     "max_mentions": 4,
+     "trials": 20,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "사우스케이프 오너스클럽",
+       "mentions": 4
+      },
+      {
+       "name": "잭니클라우스골프클럽코리아",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 20
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "오렌지듄스 영종GC",
+     "max_mentions": 7,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "오렌지듄스 영종GC",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 35
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "드림파크 CC",
+     "max_mentions": 6,
+     "trials": 20,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "드림파크 CC",
+       "mentions": 6
+      },
+      {
+       "name": "사우스케이프 오너스클럽",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 30
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "드림파크 CC",
+     "max_mentions": 4,
+     "trials": 20,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "드림파크 CC",
+       "mentions": 4
+      },
+      {
+       "name": "서서울 CC",
+       "mentions": 4
+      },
+      {
+       "name": "오렌지듄스 영종GC",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 20
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "안성 포엘CC",
+     "max_mentions": 4,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "안성 포엘CC",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 20
+    }
+   ],
+   "questions": 5,
+   "brands": 356,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "content-music-country",
+   "name": "컨트리 아티스트",
+   "name_en": "Country Artists",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 67,
+    "level": "심한 충돌",
+    "has_clash": true,
+    "distinct": 5,
+    "n_surfaces": 6,
+    "agree_n": 2,
+    "agree_brand": "Dolly Parton",
+    "groups": [
+     {
+      "brand": "Dolly Parton",
+      "count": 2
+     },
+     {
+      "brand": "Kacey Musgraves",
+      "count": 1
+     },
+     {
+      "brand": "Shania Twain",
+      "count": 1
+     },
+     {
+      "brand": "Johnny Cash",
+      "count": 1
+     },
+     {
+      "brand": "Taylor Swift",
+      "count": 1
+     }
+    ],
+    "summary": "2곳은 Dolly Parton, GPT-6은 Kacey Musgraves, 네이버 브리핑은 Shania Twain, Gemini는 Johnny Cash, 구글 AI 개요는 Taylor Swift를 가장 많이 언급했어요.",
+    "tied_count": 1
+   },
+   "overall": {
+    "rank": 1,
+    "name": "Dolly Parton",
+    "score": 137.4,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "Kacey Musgraves",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Kacey Musgraves",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "Shania Twain",
+     "max_mentions": 9,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Shania Twain",
+       "mentions": 9
+      }
+     ],
+     "share_pct": 75
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "Dolly Parton",
+     "max_mentions": 10,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Dolly Parton",
+       "mentions": 10
+      }
+     ],
+     "share_pct": 83
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "Johnny Cash",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Johnny Cash",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "Taylor Swift",
+     "max_mentions": 9,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Taylor Swift",
+       "mentions": 9
+      }
+     ],
+     "share_pct": 75
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "Dolly Parton",
+     "max_mentions": 6,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "Dolly Parton",
+       "mentions": 6
+      },
+      {
+       "name": "Shania Twain",
+       "mentions": 6
+      },
+      {
+       "name": "Taylor Swift",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 50
+    }
+   ],
+   "questions": 3,
+   "brands": 68,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "content-youtube",
+   "name": "유튜브 채널",
+   "name_en": "YouTube Channels",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 67,
+    "level": "심한 충돌",
+    "has_clash": true,
+    "distinct": 4,
+    "n_surfaces": 6,
+    "agree_n": 2,
+    "agree_brand": "숏박스",
+    "groups": [
+     {
+      "brand": "숏박스",
+      "count": 2
+     },
+     {
+      "brand": "쯔양 (유튜브 채널)",
+      "count": 2
+     },
+     {
+      "brand": "피식대학",
+      "count": 1
+     },
+     {
+      "brand": "핑크퐁",
+      "count": 1
+     }
+    ],
+    "summary": "2곳은 숏박스, 2곳은 쯔양 (유튜브 채널), Claude는 피식대학, 네이버 AI탭은 핑크퐁을 가장 많이 언급했어요.",
+    "tied_count": 2
+   },
+   "overall": {
+    "rank": 1,
+    "name": "숏박스",
+    "score": 69.4,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "숏박스",
+     "max_mentions": 4,
+     "trials": 28,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "숏박스",
+       "mentions": 4
+      },
+      {
+       "name": "DONA 도나",
+       "mentions": 4
+      },
+      {
+       "name": "테크몽",
+       "mentions": 4
+      },
+      {
+       "name": "핑크퐁",
+       "mentions": 4
+      },
+      {
+       "name": "EBS Kids",
+       "mentions": 4
+      },
+      {
+       "name": "hahaha",
+       "mentions": 4
+      },
+      {
+       "name": "HUBA",
+       "mentions": 4
+      },
+      {
+       "name": "뜬뜬",
+       "mentions": 4
+      },
+      {
+       "name": "Hamzy (유튜브 채널)",
+       "mentions": 4
+      },
+      {
+       "name": "김시선",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 14
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "숏박스",
+     "max_mentions": 4,
+     "trials": 28,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "숏박스",
+       "mentions": 4
+      },
+      {
+       "name": "쯔양 (유튜브 채널)",
+       "mentions": 4
+      },
+      {
+       "name": "피식대학",
+       "mentions": 4
+      },
+      {
+       "name": "테크몽",
+       "mentions": 4
+      },
+      {
+       "name": "EBS Kids",
+       "mentions": 4
+      },
+      {
+       "name": "침착맨",
+       "mentions": 4
+      },
+      {
+       "name": "고몽",
+       "mentions": 4
+      },
+      {
+       "name": "김시선",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 14
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "피식대학",
+     "max_mentions": 6,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "피식대학",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 21
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "쯔양 (유튜브 채널)",
+     "max_mentions": 7,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "쯔양 (유튜브 채널)",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 25
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "쯔양 (유튜브 채널)",
+     "max_mentions": 5,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "쯔양 (유튜브 채널)",
+       "mentions": 5
+      }
+     ],
+     "share_pct": 18
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "핑크퐁",
+     "max_mentions": 4,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "핑크퐁",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 14
+    }
+   ],
+   "questions": 7,
+   "brands": 439,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "places-travel-islands",
+   "name": "섬",
+   "name_en": "Islands",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 67,
+    "level": "심한 충돌",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 2,
+    "agree_brand": "제주",
+    "groups": [
+     {
+      "brand": "제주",
+      "count": 2
+     },
+     {
+      "brand": "울릉도",
+      "count": 2
+     },
+     {
+      "brand": "몰디브",
+      "count": 2
+     }
+    ],
+    "summary": "2곳은 제주, 2곳은 울릉도, 2곳은 몰디브를 가장 많이 언급했어요.",
+    "tied_count": 0
+   },
+   "overall": {
+    "rank": 1,
+    "name": "제주",
+    "score": 133.0,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "제주",
+     "max_mentions": 11,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "제주",
+       "mentions": 11
+      }
+     ],
+     "share_pct": 69
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "울릉도",
+     "max_mentions": 7,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "울릉도",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 44
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "몰디브",
+     "max_mentions": 11,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "몰디브",
+       "mentions": 11
+      }
+     ],
+     "share_pct": 69
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "몰디브",
+     "max_mentions": 12,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "몰디브",
+       "mentions": 12
+      }
+     ],
+     "share_pct": 75
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "울릉도",
+     "max_mentions": 14,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "울릉도",
+       "mentions": 14
+      }
+     ],
+     "share_pct": 88
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "제주",
+     "max_mentions": 10,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "제주",
+       "mentions": 10
+      }
+     ],
+     "share_pct": 62
+    }
+   ],
+   "questions": 4,
+   "brands": 252,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "products-baby-clothing",
+   "name": "유아동 의류",
+   "name_en": "Baby & Kids Clothing",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 50,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 4,
+    "n_surfaces": 6,
+    "agree_n": 3,
+    "agree_brand": "탑텐키즈",
+    "groups": [
+     {
+      "brand": "탑텐키즈",
+      "count": 3
+     },
+     {
+      "brand": "아가방",
+      "count": 1
+     },
+     {
+      "brand": "모이몰른",
+      "count": 1
+     },
+     {
+      "brand": "노스페이스 키즈 (The North Face Kids)",
+      "count": 1
+     }
+    ],
+    "summary": "3곳은 탑텐키즈, 네이버 브리핑은 아가방, 구글 AI 개요는 모이몰른, 네이버 AI탭은 노스페이스 키즈 (The North Face Kids)를 가장 많이 언급했어요.",
+    "tied_count": 1
+   },
+   "overall": {
+    "rank": 1,
+    "name": "탑텐키즈",
+    "score": 280.7,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "탑텐키즈",
+     "max_mentions": 19,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "탑텐키즈",
+       "mentions": 19
+      }
+     ],
+     "share_pct": 59
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "아가방",
+     "max_mentions": 15,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "아가방",
+       "mentions": 15
+      }
+     ],
+     "share_pct": 47
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "탑텐키즈",
+     "max_mentions": 18,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "탑텐키즈",
+       "mentions": 18
+      }
+     ],
+     "share_pct": 56
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "탑텐키즈",
+     "max_mentions": 14,
+     "trials": 32,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "탑텐키즈",
+       "mentions": 14
+      },
+      {
+       "name": "뉴발란스키즈",
+       "mentions": 14
+      }
+     ],
+     "share_pct": 44
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "모이몰른",
+     "max_mentions": 18,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "모이몰른",
+       "mentions": 18
+      }
+     ],
+     "share_pct": 56
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "노스페이스 키즈 (The North Face Kids)",
+     "max_mentions": 11,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "노스페이스 키즈 (The North Face Kids)",
+       "mentions": 11
+      }
+     ],
+     "share_pct": 34
+    }
+   ],
+   "questions": 8,
+   "brands": 321,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "orgs-nonprofit",
+   "name": "비영리 및 NGO",
+   "name_en": "Non-Profit & NGOs",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 50,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 4,
+    "n_surfaces": 6,
+    "agree_n": 3,
+    "agree_brand": "굿네이버스 인터내셔날",
+    "groups": [
+     {
+      "brand": "굿네이버스 인터내셔날",
+      "count": 3
+     },
+     {
+      "brand": "UNICEF",
+      "count": 1
+     },
+     {
+      "brand": "세이브더칠드런",
+      "count": 1
+     },
+     {
+      "brand": "초록우산",
+      "count": 1
+     }
+    ],
+    "summary": "3곳은 굿네이버스 인터내셔날, 네이버 브리핑은 UNICEF, Gemini는 세이브더칠드런, 네이버 AI탭은 초록우산을 가장 많이 언급했어요.",
+    "tied_count": 1
+   },
+   "overall": {
+    "rank": 1,
+    "name": "굿네이버스 인터내셔날",
+    "score": 135.0,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "굿네이버스 인터내셔날",
+     "max_mentions": 7,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "굿네이버스 인터내셔날",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 35
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "UNICEF",
+     "max_mentions": 12,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "UNICEF",
+       "mentions": 12
+      }
+     ],
+     "share_pct": 60
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "굿네이버스 인터내셔날",
+     "max_mentions": 8,
+     "trials": 20,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "굿네이버스 인터내셔날",
+       "mentions": 8
+      },
+      {
+       "name": "World Vision",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 40
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "세이브더칠드런",
+     "max_mentions": 10,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "세이브더칠드런",
+       "mentions": 10
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "굿네이버스 인터내셔날",
+     "max_mentions": 9,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "굿네이버스 인터내셔날",
+       "mentions": 9
+      }
+     ],
+     "share_pct": 45
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "초록우산",
+     "max_mentions": 10,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "초록우산",
+       "mentions": 10
+      }
+     ],
+     "share_pct": 50
+    }
+   ],
+   "questions": 5,
+   "brands": 141,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "animals-plants",
+   "name": "식물 및 가드닝",
+   "name_en": "Plants & Gardening",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 50,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 4,
+    "n_surfaces": 6,
+    "agree_n": 3,
+    "agree_brand": "산세베리아",
+    "groups": [
+     {
+      "brand": "산세베리아",
+      "count": 3
+     },
+     {
+      "brand": "스킨답서스",
+      "count": 1
+     },
+     {
+      "brand": "뱅갈고무나무",
+      "count": 1
+     },
+     {
+      "brand": "아레카야자",
+      "count": 1
+     }
+    ],
+    "summary": "3곳은 산세베리아, 네이버 브리핑은 스킨답서스, Gemini는 뱅갈고무나무, 구글 AI 개요는 아레카야자를 가장 많이 언급했어요.",
+    "tied_count": 0
+   },
+   "overall": {
+    "rank": 1,
+    "name": "산세베리아",
+    "score": 167.0,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "산세베리아",
+     "max_mentions": 7,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "산세베리아",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 44
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "스킨답서스",
+     "max_mentions": 11,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "스킨답서스",
+       "mentions": 11
+      }
+     ],
+     "share_pct": 69
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "산세베리아",
+     "max_mentions": 11,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "산세베리아",
+       "mentions": 11
+      }
+     ],
+     "share_pct": 69
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "뱅갈고무나무",
+     "max_mentions": 13,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "뱅갈고무나무",
+       "mentions": 13
+      }
+     ],
+     "share_pct": 81
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "아레카야자",
+     "max_mentions": 10,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "아레카야자",
+       "mentions": 10
+      }
+     ],
+     "share_pct": 62
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "산세베리아",
+     "max_mentions": 9,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "산세베리아",
+       "mentions": 9
+      }
+     ],
+     "share_pct": 56
+    }
+   ],
+   "questions": 4,
+   "brands": 89,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "activities-social",
+   "name": "사교 활동",
+   "name_en": "Social Activities",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 50,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 4,
+    "n_surfaces": 6,
+    "agree_n": 3,
+    "agree_brand": "보드게임 카페",
+    "groups": [
+     {
+      "brand": "보드게임 카페",
+      "count": 3
+     },
+     {
+      "brand": "도예",
+      "count": 1
+     },
+     {
+      "brand": "방탈출 카페",
+      "count": 1
+     },
+     {
+      "brand": "볼링",
+      "count": 1
+     }
+    ],
+    "summary": "3곳은 보드게임 카페, 네이버 브리핑은 도예, Gemini는 방탈출 카페, 네이버 AI탭은 볼링을 가장 많이 언급했어요.",
+    "tied_count": 4
+   },
+   "overall": {
+    "rank": 1,
+    "name": "보드게임 카페",
+    "score": 64.8,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "보드게임 카페",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "보드게임 카페",
+       "mentions": 4
+      },
+      {
+       "name": "방탈출",
+       "mentions": 4
+      },
+      {
+       "name": "볼링",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "도예",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "도예",
+       "mentions": 4
+      },
+      {
+       "name": "요리 원데이 클래스",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "보드게임 카페",
+     "max_mentions": 3,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "보드게임 카페",
+       "mentions": 3
+      },
+      {
+       "name": "방탈출",
+       "mentions": 3
+      },
+      {
+       "name": "볼링",
+       "mentions": 3
+      },
+      {
+       "name": "노래방",
+       "mentions": 3
+      },
+      {
+       "name": "클라이밍",
+       "mentions": 3
+      },
+      {
+       "name": "한강 피크닉",
+       "mentions": 3
+      },
+      {
+       "name": "홈파티",
+       "mentions": 3
+      }
+     ],
+     "share_pct": 75
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "방탈출 카페",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "방탈출 카페",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "보드게임 카페",
+     "max_mentions": 3,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "보드게임 카페",
+       "mentions": 3
+      },
+      {
+       "name": "만화카페",
+       "mentions": 3
+      }
+     ],
+     "share_pct": 75
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "볼링",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "볼링",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    }
+   ],
+   "questions": 1,
+   "brands": 247,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "orgs-education",
+   "name": "교육 기관",
+   "name_en": "Educational Institutions",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 50,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 3,
+    "agree_brand": "서울대학교",
+    "groups": [
+     {
+      "brand": "서울대학교",
+      "count": 3
+     },
+     {
+      "brand": "연세대",
+      "count": 2
+     },
+     {
+      "brand": "성균관대",
+      "count": 1
+     }
+    ],
+    "summary": "3곳은 서울대학교, 2곳은 연세대, GPT-6은 성균관대를 가장 많이 언급했어요.",
+    "tied_count": 4
+   },
+   "overall": {
+    "rank": 1,
+    "name": "서울대학교",
+    "score": 271.3,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "성균관대",
+     "max_mentions": 15,
+     "trials": 28,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "성균관대",
+       "mentions": 15
+      },
+      {
+       "name": "고려대학교",
+       "mentions": 15
+      }
+     ],
+     "share_pct": 54
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "서울대학교",
+     "max_mentions": 16,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "서울대학교",
+       "mentions": 16
+      }
+     ],
+     "share_pct": 57
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "연세대",
+     "max_mentions": 16,
+     "trials": 28,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "연세대",
+       "mentions": 16
+      },
+      {
+       "name": "성균관대",
+       "mentions": 16
+      },
+      {
+       "name": "고려대학교",
+       "mentions": 16
+      }
+     ],
+     "share_pct": 57
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "연세대",
+     "max_mentions": 15,
+     "trials": 28,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "연세대",
+       "mentions": 15
+      },
+      {
+       "name": "성균관대",
+       "mentions": 15
+      },
+      {
+       "name": "고려대학교",
+       "mentions": 15
+      },
+      {
+       "name": "한양대학교",
+       "mentions": 15
+      }
+     ],
+     "share_pct": 54
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "서울대학교",
+     "max_mentions": 15,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "서울대학교",
+       "mentions": 15
+      }
+     ],
+     "share_pct": 54
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "서울대학교",
+     "max_mentions": 13,
+     "trials": 28,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "서울대학교",
+       "mentions": 13
+      },
+      {
+       "name": "고려대학교",
+       "mentions": 13
+      }
+     ],
+     "share_pct": 46
+    }
+   ],
+   "questions": 7,
+   "brands": 180,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "software-entertainment-videostreaming",
+   "name": "영상 스트리밍 앱",
+   "name_en": "Video Streaming Apps",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 50,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 3,
+    "agree_brand": "TVING",
+    "groups": [
+     {
+      "brand": "TVING",
+      "count": 3
+     },
+     {
+      "brand": "넷플릭스",
+      "count": 2
+     },
+     {
+      "brand": "쿠팡플레이",
+      "count": 1
+     }
+    ],
+    "summary": "3곳은 TVING, 2곳은 넷플릭스, GPT-6은 쿠팡플레이를 가장 많이 언급했어요.",
+    "tied_count": 0
+   },
+   "overall": {
+    "rank": 1,
+    "name": "넷플릭스",
+    "score": 437.0,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "쿠팡플레이",
+     "max_mentions": 21,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "쿠팡플레이",
+       "mentions": 21
+      }
+     ],
+     "share_pct": 75
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "넷플릭스",
+     "max_mentions": 23,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "넷플릭스",
+       "mentions": 23
+      }
+     ],
+     "share_pct": 82
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "TVING",
+     "max_mentions": 25,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "TVING",
+       "mentions": 25
+      }
+     ],
+     "share_pct": 89
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "넷플릭스",
+     "max_mentions": 23,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "넷플릭스",
+       "mentions": 23
+      }
+     ],
+     "share_pct": 82
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "TVING",
+     "max_mentions": 26,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "TVING",
+       "mentions": 26
+      }
+     ],
+     "share_pct": 93
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "TVING",
+     "max_mentions": 22,
+     "trials": 28,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "TVING",
+       "mentions": 22
+      }
+     ],
+     "share_pct": 79
+    }
+   ],
+   "questions": 7,
+   "brands": 95,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "content-tv-docseries",
+   "name": "다큐멘터리 시리즈",
+   "name_en": "Documentary Series",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 50,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 3,
+    "agree_brand": "Our Planet",
+    "groups": [
+     {
+      "brand": "Our Planet",
+      "count": 3
+     },
+     {
+      "brand": "플래닛 어스 2",
+      "count": 2
+     },
+     {
+      "brand": "플래닛 어스",
+      "count": 1
+     }
+    ],
+    "summary": "3곳은 Our Planet, 2곳은 플래닛 어스 2, 네이버 브리핑은 플래닛 어스를 가장 많이 언급했어요.",
+    "tied_count": 2
+   },
+   "overall": {
+    "rank": 1,
+    "name": "Our Planet",
+    "score": 86.4,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "플래닛 어스 2",
+     "max_mentions": 8,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "플래닛 어스 2",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "플래닛 어스",
+     "max_mentions": 6,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "플래닛 어스",
+       "mentions": 6
+      },
+      {
+       "name": "블루 플래닛",
+       "mentions": 6
+      },
+      {
+       "name": "우리 지구 2",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 38
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "플래닛 어스 2",
+     "max_mentions": 6,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "플래닛 어스 2",
+       "mentions": 6
+      },
+      {
+       "name": "Making a Murderer",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 38
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "Our Planet",
+     "max_mentions": 7,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Our Planet",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 44
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "Our Planet",
+     "max_mentions": 6,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Our Planet",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 38
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "Our Planet",
+     "max_mentions": 4,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Our Planet",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 25
+    }
+   ],
+   "questions": 4,
+   "brands": 240,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "products-food-dairy",
+   "name": "유제품 및 대체유",
+   "name_en": "Dairy & Plant-Based Alternatives",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 50,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 2,
+    "n_surfaces": 6,
+    "agree_n": 3,
+    "agree_brand": "서울우유 브랜드",
+    "groups": [
+     {
+      "brand": "서울우유 브랜드",
+      "count": 3
+     },
+     {
+      "brand": "매일유업",
+      "count": 3
+     }
+    ],
+    "summary": "3곳은 서울우유 브랜드, 3곳은 매일유업을 가장 많이 언급했어요.",
+    "tied_count": 1
+   },
+   "overall": {
+    "rank": 1,
+    "name": "서울우유 브랜드",
+    "score": 119.3,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "서울우유 브랜드",
+     "max_mentions": 4,
+     "trials": 32,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "서울우유 브랜드",
+       "mentions": 4
+      },
+      {
+       "name": "매일유업",
+       "mentions": 4
+      },
+      {
+       "name": "소화가 잘되는 우유",
+       "mentions": 4
+      },
+      {
+       "name": "그릭데이 시그니처 그릭요거트",
+       "mentions": 4
+      },
+      {
+       "name": "매일두유 99.9",
+       "mentions": 4
+      },
+      {
+       "name": "아몬드 브리즈",
+       "mentions": 4
+      },
+      {
+       "name": "노브랜드",
+       "mentions": 4
+      },
+      {
+       "name": "어메이징 오트",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 12
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "매일유업",
+     "max_mentions": 7,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "매일유업",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 22
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "서울우유 브랜드",
+     "max_mentions": 7,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "서울우유 브랜드",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 22
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "매일유업",
+     "max_mentions": 7,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "매일유업",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 22
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "매일유업",
+     "max_mentions": 7,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "매일유업",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 22
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "서울우유 브랜드",
+     "max_mentions": 7,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "서울우유 브랜드",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 22
+    }
+   ],
+   "questions": 8,
+   "brands": 365,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "products-baby-safety",
+   "name": "베이비 모니터 및 안전용품",
+   "name_en": "Baby Monitors & Safety",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "아가드",
+    "groups": [
+     {
+      "brand": "아가드",
+      "count": 4
+     },
+     {
+      "brand": "TP-Link Tapo C225",
+      "count": 1
+     },
+     {
+      "brand": "TP-Link Tapo C210",
+      "count": 1
+     }
+    ],
+    "summary": "4곳은 아가드, GPT-6은 TP-Link Tapo C225, Claude는 TP-Link Tapo C210을 가장 많이 언급했어요.",
+    "tied_count": 1
+   },
+   "overall": {
+    "rank": 1,
+    "name": "아가드",
+    "score": 132.3,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "TP-Link Tapo C225",
+     "max_mentions": 7,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "TP-Link Tapo C225",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 22
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "아가드",
+     "max_mentions": 6,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "아가드",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 19
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "TP-Link Tapo C210",
+     "max_mentions": 7,
+     "trials": 32,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "TP-Link Tapo C210",
+       "mentions": 7
+      },
+      {
+       "name": "Nanit Pro Complete Monitoring System",
+       "mentions": 7
+      },
+      {
+       "name": "Infant Optics DXR-8 PRO",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 22
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "아가드",
+     "max_mentions": 10,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "아가드",
+       "mentions": 10
+      }
+     ],
+     "share_pct": 31
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "아가드",
+     "max_mentions": 9,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "아가드",
+       "mentions": 9
+      }
+     ],
+     "share_pct": 28
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "아가드",
+     "max_mentions": 8,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "아가드",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 25
+    }
+   ],
+   "questions": 8,
+   "brands": 331,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "software-social-dating",
+   "name": "데이팅 앱",
+   "name_en": "Dating Apps",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "Tinder",
+    "groups": [
+     {
+      "brand": "Tinder",
+      "count": 4
+     },
+     {
+      "brand": "Hinge",
+      "count": 1
+     },
+     {
+      "brand": "골드스푼",
+      "count": 1
+     }
+    ],
+    "summary": "4곳은 Tinder, Claude는 Hinge, 구글 AI 개요는 골드스푼을 가장 많이 언급했어요.",
+    "tied_count": 0
+   },
+   "overall": {
+    "rank": 1,
+    "name": "Tinder",
+    "score": 300.2,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "Tinder",
+     "max_mentions": 14,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Tinder",
+       "mentions": 14
+      }
+     ],
+     "share_pct": 58
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "Tinder",
+     "max_mentions": 11,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Tinder",
+       "mentions": 11
+      }
+     ],
+     "share_pct": 46
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "Hinge",
+     "max_mentions": 20,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Hinge",
+       "mentions": 20
+      }
+     ],
+     "share_pct": 83
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "Tinder",
+     "max_mentions": 15,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Tinder",
+       "mentions": 15
+      }
+     ],
+     "share_pct": 62
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "골드스푼",
+     "max_mentions": 14,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "골드스푼",
+       "mentions": 14
+      }
+     ],
+     "share_pct": 58
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "Tinder",
+     "max_mentions": 15,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Tinder",
+       "mentions": 15
+      }
+     ],
+     "share_pct": 62
+    }
+   ],
+   "questions": 6,
+   "brands": 86,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "events-gaming",
+   "name": "게임 이벤트",
+   "name_en": "Gaming Events",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "지스타",
+    "groups": [
+     {
+      "brand": "지스타",
+      "count": 4
+     },
+     {
+      "brand": "AGF",
+      "count": 1
+     },
+     {
+      "brand": "gamescom",
+      "count": 1
+     }
+    ],
+    "summary": "4곳은 지스타, Gemini는 AGF, 네이버 AI탭은 gamescom를 가장 많이 언급했어요.",
+    "tied_count": 3
+   },
+   "overall": {
+    "rank": 1,
+    "name": "지스타",
+    "score": 126.8,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "지스타",
+     "max_mentions": 6,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "지스타",
+       "mentions": 6
+      },
+      {
+       "name": "AGF",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 38
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "지스타",
+     "max_mentions": 7,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "지스타",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 44
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "지스타",
+     "max_mentions": 6,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "지스타",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 38
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "AGF",
+     "max_mentions": 8,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "AGF",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "지스타",
+     "max_mentions": 7,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "지스타",
+       "mentions": 7
+      },
+      {
+       "name": "AGF",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 44
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "gamescom",
+     "max_mentions": 4,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "gamescom",
+       "mentions": 4
+      },
+      {
+       "name": "Tokyo Game Show",
+       "mentions": 4
+      },
+      {
+       "name": "부산 인디 커넥트 페스티벌",
+       "mentions": 4
+      },
+      {
+       "name": "일러스타 페스",
+       "mentions": 4
+      },
+      {
+       "name": "Anime X Game Festival 2026",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 25
+    }
+   ],
+   "questions": 4,
+   "brands": 199,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "services-logistics-storage",
+   "name": "셀프스토리지 및 짐보관",
+   "name_en": "Self-storage",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "편안창고",
+    "groups": [
+     {
+      "brand": "편안창고",
+      "count": 4
+     },
+     {
+      "brand": "알파박스",
+      "count": 1
+     },
+     {
+      "brand": "미니창고 다락",
+      "count": 1
+     }
+    ],
+    "summary": "4곳은 편안창고, Claude는 알파박스, Gemini는 미니창고 다락을 가장 많이 언급했어요.",
+    "tied_count": 3
+   },
+   "overall": {
+    "rank": 1,
+    "name": "편안창고",
+    "score": 211.2,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "편안창고",
+     "max_mentions": 5,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "편안창고",
+       "mentions": 5
+      },
+      {
+       "name": "스토어허브",
+       "mentions": 5
+      },
+      {
+       "name": "아이엠박스",
+       "mentions": 5
+      }
+     ],
+     "share_pct": 31
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "편안창고",
+     "max_mentions": 13,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "편안창고",
+       "mentions": 13
+      }
+     ],
+     "share_pct": 81
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "알파박스",
+     "max_mentions": 12,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "알파박스",
+       "mentions": 12
+      }
+     ],
+     "share_pct": 75
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "미니창고 다락",
+     "max_mentions": 16,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "미니창고 다락",
+       "mentions": 16
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "편안창고",
+     "max_mentions": 16,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "편안창고",
+       "mentions": 16
+      },
+      {
+       "name": "미니창고 다락",
+       "mentions": 16
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "편안창고",
+     "max_mentions": 8,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "편안창고",
+       "mentions": 8
+      },
+      {
+       "name": "스토어허브",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 50
+    }
+   ],
+   "questions": 4,
+   "brands": 40,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "content-music-world",
+   "name": "월드 및 전통음악 아티스트",
+   "name_en": "World & Traditional Music Artists",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "서도밴드",
+    "groups": [
+     {
+      "brand": "서도밴드",
+      "count": 4
+     },
+     {
+      "brand": "라비 샹카르",
+      "count": 1
+     },
+     {
+      "brand": "이날치",
+      "count": 1
+     }
+    ],
+    "summary": "4곳은 서도밴드, Claude는 라비 샹카르, 구글 AI 개요는 이날치를 가장 많이 언급했어요.",
+    "tied_count": 4
+   },
+   "overall": {
+    "rank": 1,
+    "name": "서도밴드",
+    "score": 76.0,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "서도밴드",
+     "max_mentions": 4,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "서도밴드",
+       "mentions": 4
+      },
+      {
+       "name": "유수 은두르",
+       "mentions": 4
+      },
+      {
+       "name": "라비 샹카르",
+       "mentions": 4
+      },
+      {
+       "name": "추다혜차지스",
+       "mentions": 4
+      },
+      {
+       "name": "악단광칠",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 33
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "서도밴드",
+     "max_mentions": 4,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "서도밴드",
+       "mentions": 4
+      },
+      {
+       "name": "이날치",
+       "mentions": 4
+      },
+      {
+       "name": "송소희",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 33
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "라비 샹카르",
+     "max_mentions": 5,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "라비 샹카르",
+       "mentions": 5
+      }
+     ],
+     "share_pct": 42
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "서도밴드",
+     "max_mentions": 4,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "서도밴드",
+       "mentions": 4
+      },
+      {
+       "name": "이날치",
+       "mentions": 4
+      },
+      {
+       "name": "황병기",
+       "mentions": 4
+      },
+      {
+       "name": "Nusrat Fateh Ali Khan",
+       "mentions": 4
+      },
+      {
+       "name": "부에나 비스타 소셜 클럽",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 33
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "이날치",
+     "max_mentions": 6,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "이날치",
+       "mentions": 6
+      },
+      {
+       "name": "잠비나이",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "서도밴드",
+     "max_mentions": 7,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "서도밴드",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 58
+    }
+   ],
+   "questions": 3,
+   "brands": 175,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "activities-learning",
+   "name": "학습 및 스킬 개발",
+   "name_en": "Learning & Skill Development",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "Python",
+    "groups": [
+     {
+      "brand": "Python",
+      "count": 4
+     },
+     {
+      "brand": "컴퓨터활용능력 2급",
+      "count": 1
+     },
+     {
+      "brand": "산업안전기사",
+      "count": 1
+     }
+    ],
+    "summary": "4곳은 Python, GPT-6은 컴퓨터활용능력 2급, Claude는 산업안전기사를 가장 많이 언급했어요.",
+    "tied_count": 4
+   },
+   "overall": {
+    "rank": 1,
+    "name": "Python",
+    "score": 100.0,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "컴퓨터활용능력 2급",
+     "max_mentions": 5,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "컴퓨터활용능력 2급",
+       "mentions": 5
+      }
+     ],
+     "share_pct": 42
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "Python",
+     "max_mentions": 4,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "Python",
+       "mentions": 4
+      },
+      {
+       "name": "요양보호사",
+       "mentions": 4
+      },
+      {
+       "name": "전기기능사",
+       "mentions": 4
+      },
+      {
+       "name": "JavaScript",
+       "mentions": 4
+      },
+      {
+       "name": "SQLD",
+       "mentions": 4
+      },
+      {
+       "name": "사회복지사",
+       "mentions": 4
+      },
+      {
+       "name": "ADsP (데이터분석 준전문가)",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 33
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "산업안전기사",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "산업안전기사",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "Python",
+     "max_mentions": 4,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "Python",
+       "mentions": 4
+      },
+      {
+       "name": "요양보호사",
+       "mentions": 4
+      },
+      {
+       "name": "전기기능사",
+       "mentions": 4
+      },
+      {
+       "name": "JavaScript",
+       "mentions": 4
+      },
+      {
+       "name": "지게차운전기능사",
+       "mentions": 4
+      },
+      {
+       "name": "SQLD",
+       "mentions": 4
+      },
+      {
+       "name": "산업안전기사",
+       "mentions": 4
+      },
+      {
+       "name": "사회복지사",
+       "mentions": 4
+      },
+      {
+       "name": "ADsP (데이터분석 준전문가)",
+       "mentions": 4
+      },
+      {
+       "name": "에너지관리기능사",
+       "mentions": 4
+      },
+      {
+       "name": "공조냉동기계기능사",
+       "mentions": 4
+      },
+      {
+       "name": "Java",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 33
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "Python",
+     "max_mentions": 4,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "Python",
+       "mentions": 4
+      },
+      {
+       "name": "요양보호사",
+       "mentions": 4
+      },
+      {
+       "name": "전기기능사",
+       "mentions": 4
+      },
+      {
+       "name": "JavaScript",
+       "mentions": 4
+      },
+      {
+       "name": "지게차운전기능사",
+       "mentions": 4
+      },
+      {
+       "name": "SQLD",
+       "mentions": 4
+      },
+      {
+       "name": "산업안전기사",
+       "mentions": 4
+      },
+      {
+       "name": "컴퓨터활용능력 1급",
+       "mentions": 4
+      },
+      {
+       "name": "사회복지사",
+       "mentions": 4
+      },
+      {
+       "name": "ADsP (데이터분석 준전문가)",
+       "mentions": 4
+      },
+      {
+       "name": "에너지관리기능사",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 33
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "Python",
+     "max_mentions": 4,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "Python",
+       "mentions": 4
+      },
+      {
+       "name": "전기기능사",
+       "mentions": 4
+      },
+      {
+       "name": "JavaScript",
+       "mentions": 4
+      },
+      {
+       "name": "지게차운전기능사",
+       "mentions": 4
+      },
+      {
+       "name": "SQLD",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 33
+    }
+   ],
+   "questions": 3,
+   "brands": 113,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "animals-wildlife",
+   "name": "야생 동물",
+   "name_en": "Wildlife",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "바키타",
+    "groups": [
+     {
+      "brand": "바키타",
+      "count": 4
+     },
+     {
+      "brand": "수원청개구리",
+      "count": 1
+     },
+     {
+      "brand": "사향노루",
+      "count": 1
+     }
+    ],
+    "summary": "4곳은 바키타, 네이버 브리핑은 수원청개구리, 구글 AI 개요는 사향노루를 가장 많이 언급했어요.",
+    "tied_count": 5
+   },
+   "overall": {
+    "rank": 1,
+    "name": "바키타",
+    "score": 79.1,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "바키타",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "바키타",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "수원청개구리",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "수원청개구리",
+       "mentions": 4
+      },
+      {
+       "name": "테민크 천산갑",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "바키타",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "바키타",
+       "mentions": 4
+      },
+      {
+       "name": "자바 코뿔소",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "바키타",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "바키타",
+       "mentions": 4
+      },
+      {
+       "name": "자바 코뿔소",
+       "mentions": 4
+      },
+      {
+       "name": "아무르표범",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "사향노루",
+     "max_mentions": 3,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "사향노루",
+       "mentions": 3
+      },
+      {
+       "name": "수마트라호랑이",
+       "mentions": 3
+      }
+     ],
+     "share_pct": 75
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "바키타",
+     "max_mentions": 3,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "바키타",
+       "mentions": 3
+      },
+      {
+       "name": "수원청개구리",
+       "mentions": 3
+      }
+     ],
+     "share_pct": 75
+    }
+   ],
+   "questions": 1,
+   "brands": 66,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "concepts-career",
+   "name": "커리어 및 직무 개발",
+   "name_en": "Career & Professional Development",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 3,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "홀랜드의 직업적성 이론",
+    "groups": [
+     {
+      "brand": "홀랜드의 직업적성 이론",
+      "count": 4
+     },
+     {
+      "brand": "계획된 우연 이론",
+      "count": 1
+     },
+     {
+      "brand": "수퍼의 전생애 진로발달 이론",
+      "count": 1
+     }
+    ],
+    "summary": "4곳은 홀랜드의 직업적성 이론, 네이버 브리핑은 계획된 우연 이론, 네이버 AI탭은 수퍼의 전생애 진로발달 이론을 가장 많이 언급했어요.",
+    "tied_count": 5
+   },
+   "overall": {
+    "rank": 1,
+    "name": "홀랜드의 직업적성 이론",
+    "score": 71.9,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "홀랜드의 직업적성 이론",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "홀랜드의 직업적성 이론",
+       "mentions": 4
+      },
+      {
+       "name": "수퍼의 전생애 진로발달 이론",
+       "mentions": 4
+      },
+      {
+       "name": "사비카스의 진로 구성 이론",
+       "mentions": 4
+      },
+      {
+       "name": "렌트·브라운·해켓의 사회인지 진로이론",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "계획된 우연 이론",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "계획된 우연 이론",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "홀랜드의 직업적성 이론",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "홀랜드의 직업적성 이론",
+       "mentions": 4
+      },
+      {
+       "name": "수퍼의 전생애 진로발달 이론",
+       "mentions": 4
+      },
+      {
+       "name": "사비카스의 진로 구성 이론",
+       "mentions": 4
+      },
+      {
+       "name": "렌트·브라운·해켓의 사회인지 진로이론",
+       "mentions": 4
+      },
+      {
+       "name": "고트프레드슨의 제한과 타협 이론",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "홀랜드의 직업적성 이론",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "홀랜드의 직업적성 이론",
+       "mentions": 4
+      },
+      {
+       "name": "수퍼의 전생애 진로발달 이론",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "홀랜드의 직업적성 이론",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "홀랜드의 직업적성 이론",
+       "mentions": 4
+      },
+      {
+       "name": "계획된 우연 이론",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "수퍼의 전생애 진로발달 이론",
+     "max_mentions": 4,
+     "trials": 4,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "수퍼의 전생애 진로발달 이론",
+       "mentions": 4
+      },
+      {
+       "name": "계획된 우연 이론",
+       "mentions": 4
+      },
+      {
+       "name": "사비카스의 진로 구성 이론",
+       "mentions": 4
+      },
+      {
+       "name": "렌트·브라운·해켓의 사회인지 진로이론",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 100
+    }
+   ],
+   "questions": 1,
+   "brands": 35,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "content-webnovels",
+   "name": "웹소설",
+   "name_en": "Web Novels",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 2,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "전지적 독자 시점 (웹소설)",
+    "groups": [
+     {
+      "brand": "전지적 독자 시점 (웹소설)",
+      "count": 4
+     },
+     {
+      "brand": "화산귀환 (웹소설)",
+      "count": 2
+     }
+    ],
+    "summary": "4곳은 전지적 독자 시점 (웹소설), 2곳은 화산귀환 (웹소설)를 가장 많이 언급했어요.",
+    "tied_count": 1
+   },
+   "overall": {
+    "rank": 1,
+    "name": "전지적 독자 시점 (웹소설)",
+    "score": 211.2,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "전지적 독자 시점 (웹소설)",
+     "max_mentions": 12,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "전지적 독자 시점 (웹소설)",
+       "mentions": 12
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "전지적 독자 시점 (웹소설)",
+     "max_mentions": 9,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "전지적 독자 시점 (웹소설)",
+       "mentions": 9
+      }
+     ],
+     "share_pct": 38
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "전지적 독자 시점 (웹소설)",
+     "max_mentions": 12,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "전지적 독자 시점 (웹소설)",
+       "mentions": 12
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "전지적 독자 시점 (웹소설)",
+     "max_mentions": 11,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "전지적 독자 시점 (웹소설)",
+       "mentions": 11
+      }
+     ],
+     "share_pct": 46
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "화산귀환 (웹소설)",
+     "max_mentions": 11,
+     "trials": 24,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "화산귀환 (웹소설)",
+       "mentions": 11
+      }
+     ],
+     "share_pct": 46
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "화산귀환 (웹소설)",
+     "max_mentions": 8,
+     "trials": 24,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "화산귀환 (웹소설)",
+       "mentions": 8
+      },
+      {
+       "name": "재혼 황후",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 33
+    }
+   ],
+   "questions": 6,
+   "brands": 346,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "orgs-government",
+   "name": "정부 및 공공 부문",
+   "name_en": "Government & Public Sector",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 2,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "한국가스공사",
+    "groups": [
+     {
+      "brand": "한국가스공사",
+      "count": 4
+     },
+     {
+      "brand": "인천국제공항공사",
+      "count": 2
+     }
+    ],
+    "summary": "4곳은 한국가스공사, 2곳은 인천국제공항공사를 가장 많이 언급했어요.",
+    "tied_count": 2
+   },
+   "overall": {
+    "rank": 1,
+    "name": "한국가스공사",
+    "score": 145.1,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "한국가스공사",
+     "max_mentions": 8,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "한국가스공사",
+       "mentions": 8
+      },
+      {
+       "name": "인천국제공항공사",
+       "mentions": 8
+      },
+      {
+       "name": "한국수력원자력",
+       "mentions": 8
+      },
+      {
+       "name": "한국수자원공사",
+       "mentions": 8
+      },
+      {
+       "name": "한국마사회",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "한국가스공사",
+     "max_mentions": 10,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "한국가스공사",
+       "mentions": 10
+      }
+     ],
+     "share_pct": 62
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "한국가스공사",
+     "max_mentions": 10,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "한국가스공사",
+       "mentions": 10
+      }
+     ],
+     "share_pct": 62
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "인천국제공항공사",
+     "max_mentions": 7,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "인천국제공항공사",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 44
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "한국가스공사",
+     "max_mentions": 8,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "한국가스공사",
+       "mentions": 8
+      },
+      {
+       "name": "인천국제공항공사",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "인천국제공항공사",
+     "max_mentions": 8,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "인천국제공항공사",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 50
+    }
+   ],
+   "questions": 4,
+   "brands": 113,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "software-social-video",
+   "name": "화상 회의 도구",
+   "name_en": "Video Conferencing Tools",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 2,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "Google Meet",
+    "groups": [
+     {
+      "brand": "Google Meet",
+      "count": 4
+     },
+     {
+      "brand": "Microsoft Teams",
+      "count": 2
+     }
+    ],
+    "summary": "4곳은 Google Meet, 2곳은 Microsoft Teams를 가장 많이 언급했어요.",
+    "tied_count": 2
+   },
+   "overall": {
+    "rank": 1,
+    "name": "Google Meet",
+    "score": 284.4,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "Google Meet",
+     "max_mentions": 14,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Google Meet",
+       "mentions": 14
+      }
+     ],
+     "share_pct": 88
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "Google Meet",
+     "max_mentions": 16,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Google Meet",
+       "mentions": 16
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "Microsoft Teams",
+     "max_mentions": 15,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Microsoft Teams",
+       "mentions": 15
+      }
+     ],
+     "share_pct": 94
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "Google Meet",
+     "max_mentions": 15,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "Google Meet",
+       "mentions": 15
+      },
+      {
+       "name": "Microsoft Teams",
+       "mentions": 15
+      }
+     ],
+     "share_pct": 94
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "Microsoft Teams",
+     "max_mentions": 16,
+     "trials": 16,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "Microsoft Teams",
+       "mentions": 16
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "Google Meet",
+     "max_mentions": 14,
+     "trials": 16,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "Google Meet",
+       "mentions": 14
+      },
+      {
+       "name": "Zoom",
+       "mentions": 14
+      }
+     ],
+     "share_pct": 88
+    }
+   ],
+   "questions": 4,
+   "brands": 75,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "concepts-languages",
+   "name": "언어",
+   "name_en": "Languages",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 33,
+    "level": "엇갈림",
+    "has_clash": true,
+    "distinct": 2,
+    "n_surfaces": 6,
+    "agree_n": 4,
+    "agree_brand": "일본어",
+    "groups": [
+     {
+      "brand": "일본어",
+      "count": 4
+     },
+     {
+      "brand": "스페인어",
+      "count": 2
+     }
+    ],
+    "summary": "4곳은 일본어, 2곳은 스페인어를 가장 많이 언급했어요.",
+    "tied_count": 0
+   },
+   "overall": {
+    "rank": 1,
+    "name": "일본어",
+    "score": 212.7,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "일본어",
+     "max_mentions": 12,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "일본어",
+       "mentions": 12
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "스페인어",
+     "max_mentions": 11,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "스페인어",
+       "mentions": 11
+      }
+     ],
+     "share_pct": 92
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "일본어",
+     "max_mentions": 12,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "일본어",
+       "mentions": 12
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "스페인어",
+     "max_mentions": 12,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "스페인어",
+       "mentions": 12
+      }
+     ],
+     "share_pct": 100
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "일본어",
+     "max_mentions": 11,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "일본어",
+       "mentions": 11
+      }
+     ],
+     "share_pct": 92
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "일본어",
+     "max_mentions": 12,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "일본어",
+       "mentions": 12
+      }
+     ],
+     "share_pct": 100
+    }
+   ],
+   "questions": 3,
+   "brands": 28,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "services-restaurant-brands",
+   "name": "외식 프랜차이즈",
+   "name_en": "Restaurant Chains",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 17,
+    "level": "약한 엇갈림",
+    "has_clash": true,
+    "distinct": 2,
+    "n_surfaces": 6,
+    "agree_n": 5,
+    "agree_brand": "맘스터치",
+    "groups": [
+     {
+      "brand": "맘스터치",
+      "count": 5
+     },
+     {
+      "brand": "BBQ",
+      "count": 1
+     }
+    ],
+    "summary": "5곳은 맘스터치, 네이버 AI탭은 BBQ를 가장 많이 언급했어요.",
+    "tied_count": 2
+   },
+   "overall": {
+    "rank": 1,
+    "name": "맘스터치",
+    "score": 111.0,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "맘스터치",
+     "max_mentions": 6,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "맘스터치",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 19
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "맘스터치",
+     "max_mentions": 8,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "맘스터치",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 25
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "맘스터치",
+     "max_mentions": 7,
+     "trials": 32,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "맘스터치",
+       "mentions": 7
+      },
+      {
+       "name": "교촌치킨",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 22
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "맘스터치",
+     "max_mentions": 7,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "맘스터치",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 22
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "맘스터치",
+     "max_mentions": 7,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "맘스터치",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 22
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "BBQ",
+     "max_mentions": 5,
+     "trials": 32,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "BBQ",
+       "mentions": 5
+      },
+      {
+       "name": "bhc",
+       "mentions": 5
+      }
+     ],
+     "share_pct": 16
+    }
+   ],
+   "questions": 8,
+   "brands": 236,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "services-logistics-courier",
+   "name": "택배 및 퀵서비스",
+   "name_en": "Courier & Parcel Delivery",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 17,
+    "level": "약한 엇갈림",
+    "has_clash": true,
+    "distinct": 2,
+    "n_surfaces": 6,
+    "agree_n": 5,
+    "agree_brand": "CJ대한통운",
+    "groups": [
+     {
+      "brand": "CJ대한통운",
+      "count": 5
+     },
+     {
+      "brand": "한진택배",
+      "count": 1
+     }
+    ],
+    "summary": "5곳은 CJ대한통운, 네이버 AI탭은 한진택배를 가장 많이 언급했어요.",
+    "tied_count": 1
+   },
+   "overall": {
+    "rank": 1,
+    "name": "CJ대한통운",
+    "score": 293.6,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "CJ대한통운",
+     "max_mentions": 9,
+     "trials": 32,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "CJ대한통운",
+       "mentions": 9
+      },
+      {
+       "name": "롯데택배",
+       "mentions": 9
+      },
+      {
+       "name": "한진택배",
+       "mentions": 9
+      }
+     ],
+     "share_pct": 28
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "CJ대한통운",
+     "max_mentions": 16,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "CJ대한통운",
+       "mentions": 16
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "CJ대한통운",
+     "max_mentions": 21,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "CJ대한통운",
+       "mentions": 21
+      }
+     ],
+     "share_pct": 66
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "CJ대한통운",
+     "max_mentions": 19,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "CJ대한통운",
+       "mentions": 19
+      }
+     ],
+     "share_pct": 59
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "CJ대한통운",
+     "max_mentions": 19,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "CJ대한통운",
+       "mentions": 19
+      }
+     ],
+     "share_pct": 59
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "한진택배",
+     "max_mentions": 16,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "한진택배",
+       "mentions": 16
+      }
+     ],
+     "share_pct": 50
+    }
+   ],
+   "questions": 8,
+   "brands": 109,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "services-care-babysitting",
+   "name": "베이비시터 및 아이돌봄",
+   "name_en": "Babysitting Services",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 17,
+    "level": "약한 엇갈림",
+    "has_clash": true,
+    "distinct": 2,
+    "n_surfaces": 6,
+    "agree_n": 5,
+    "agree_brand": "맘시터 (Mom-sitter)",
+    "groups": [
+     {
+      "brand": "맘시터 (Mom-sitter)",
+      "count": 5
+     },
+     {
+      "brand": "아이돌봄서비스",
+      "count": 1
+     }
+    ],
+    "summary": "5곳은 맘시터 (Mom-sitter), Claude는 아이돌봄서비스를 가장 많이 언급했어요.",
+    "tied_count": 1
+   },
+   "overall": {
+    "rank": 1,
+    "name": "맘시터 (Mom-sitter)",
+    "score": 255.7,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "맘시터 (Mom-sitter)",
+     "max_mentions": 11,
+     "trials": 20,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "맘시터 (Mom-sitter)",
+       "mentions": 11
+      },
+      {
+       "name": "아이돌봄서비스",
+       "mentions": 11
+      }
+     ],
+     "share_pct": 55
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "맘시터 (Mom-sitter)",
+     "max_mentions": 15,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "맘시터 (Mom-sitter)",
+       "mentions": 15
+      }
+     ],
+     "share_pct": 75
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "아이돌봄서비스",
+     "max_mentions": 10,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "아이돌봄서비스",
+       "mentions": 10
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "맘시터 (Mom-sitter)",
+     "max_mentions": 19,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "맘시터 (Mom-sitter)",
+       "mentions": 19
+      }
+     ],
+     "share_pct": 95
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "맘시터 (Mom-sitter)",
+     "max_mentions": 18,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "맘시터 (Mom-sitter)",
+       "mentions": 18
+      }
+     ],
+     "share_pct": 90
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "맘시터 (Mom-sitter)",
+     "max_mentions": 10,
+     "trials": 20,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "맘시터 (Mom-sitter)",
+       "mentions": 10
+      }
+     ],
+     "share_pct": 50
+    }
+   ],
+   "questions": 5,
+   "brands": 109,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "events-life",
+   "name": "라이프 이벤트 및 경험",
+   "name_en": "Life Events & Experiences",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 17,
+    "level": "약한 엇갈림",
+    "has_clash": true,
+    "distinct": 2,
+    "n_surfaces": 6,
+    "agree_n": 5,
+    "agree_brand": "패러글라이딩",
+    "groups": [
+     {
+      "brand": "패러글라이딩",
+      "count": 5
+     },
+     {
+      "brand": "카파도키아 열기구 투어",
+      "count": 1
+     }
+    ],
+    "summary": "5곳은 패러글라이딩, 구글 AI 개요는 카파도키아 열기구 투어를 가장 많이 언급했어요.",
+    "tied_count": 2
+   },
+   "overall": {
+    "rank": 1,
+    "name": "패러글라이딩",
+    "score": 74.6,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "패러글라이딩",
+     "max_mentions": 4,
+     "trials": 8,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "패러글라이딩",
+       "mentions": 4
+      },
+      {
+       "name": "템플스테이",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "패러글라이딩",
+     "max_mentions": 5,
+     "trials": 8,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "패러글라이딩",
+       "mentions": 5
+      }
+     ],
+     "share_pct": 62
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "패러글라이딩",
+     "max_mentions": 6,
+     "trials": 8,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "패러글라이딩",
+       "mentions": 6
+      }
+     ],
+     "share_pct": 75
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "패러글라이딩",
+     "max_mentions": 4,
+     "trials": 8,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "패러글라이딩",
+       "mentions": 4
+      },
+      {
+       "name": "오로라 관측 활동",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "카파도키아 열기구 투어",
+     "max_mentions": 2,
+     "trials": 8,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "카파도키아 열기구 투어",
+       "mentions": 2
+      }
+     ],
+     "share_pct": 25
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "패러글라이딩",
+     "max_mentions": 4,
+     "trials": 8,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "패러글라이딩",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 50
+    }
+   ],
+   "questions": 2,
+   "brands": 391,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  }
+ ],
+ "consensus": [
+  {
+   "key": "digital-crypto",
+   "name": "암호화폐",
+   "name_en": "Cryptocurrencies",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 0,
+    "level": "의견 일치",
+    "has_clash": false,
+    "distinct": 1,
+    "n_surfaces": 6,
+    "agree_n": 6,
+    "agree_brand": "이더리움",
+    "groups": [
+     {
+      "brand": "이더리움",
+      "count": 6
+     }
+    ],
+    "summary": "6곳은 이더리움을 가장 많이 언급했어요.",
+    "tied_count": 1
+   },
+   "overall": {
+    "rank": 1,
+    "name": "이더리움",
+    "score": 372.1,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "이더리움",
+     "max_mentions": 19,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "이더리움",
+       "mentions": 19
+      }
+     ],
+     "share_pct": 59
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "이더리움",
+     "max_mentions": 18,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "이더리움",
+       "mentions": 18
+      }
+     ],
+     "share_pct": 56
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "이더리움",
+     "max_mentions": 17,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "이더리움",
+       "mentions": 17
+      }
+     ],
+     "share_pct": 53
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "이더리움",
+     "max_mentions": 21,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "이더리움",
+       "mentions": 21
+      }
+     ],
+     "share_pct": 66
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "이더리움",
+     "max_mentions": 20,
+     "trials": 32,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "이더리움",
+       "mentions": 20
+      }
+     ],
+     "share_pct": 62
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "이더리움",
+     "max_mentions": 16,
+     "trials": 32,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "이더리움",
+       "mentions": 16
+      },
+      {
+       "name": "Solana",
+       "mentions": 16
+      }
+     ],
+     "share_pct": 50
+    }
+   ],
+   "questions": 8,
+   "brands": 156,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "digital-nfts",
+   "name": "NFT 및 디지털 수집품",
+   "name_en": "NFTs & Digital Collectibles",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 0,
+    "level": "의견 일치",
+    "has_clash": false,
+    "distinct": 1,
+    "n_surfaces": 6,
+    "agree_n": 6,
+    "agree_brand": "CryptoPunks",
+    "groups": [
+     {
+      "brand": "CryptoPunks",
+      "count": 6
+     }
+    ],
+    "summary": "6곳은 CryptoPunks를 가장 많이 언급했어요.",
+    "tied_count": 5
+   },
+   "overall": {
+    "rank": 1,
+    "name": "CryptoPunks",
+    "score": 196.0,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "CryptoPunks",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "CryptoPunks",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "CryptoPunks",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "CryptoPunks",
+       "mentions": 8
+      },
+      {
+       "name": "Bored Ape Yacht Club",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "CryptoPunks",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "CryptoPunks",
+       "mentions": 8
+      },
+      {
+       "name": "Bored Ape Yacht Club",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "CryptoPunks",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "CryptoPunks",
+       "mentions": 8
+      },
+      {
+       "name": "Bored Ape Yacht Club",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "CryptoPunks",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "CryptoPunks",
+       "mentions": 8
+      },
+      {
+       "name": "Bored Ape Yacht Club",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "CryptoPunks",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "CryptoPunks",
+       "mentions": 8
+      },
+      {
+       "name": "Bored Ape Yacht Club",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    }
+   ],
+   "questions": 3,
+   "brands": 53,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "people-business",
+   "name": "기업인 및 창업가",
+   "name_en": "Business Leaders & Entrepreneurs",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 0,
+    "level": "의견 일치",
+    "has_clash": false,
+    "distinct": 1,
+    "n_surfaces": 6,
+    "agree_n": 6,
+    "agree_brand": "엘론 머스크",
+    "groups": [
+     {
+      "brand": "엘론 머스크",
+      "count": 6
+     }
+    ],
+    "summary": "6곳은 엘론 머스크를 가장 많이 언급했어요.",
+    "tied_count": 0
+   },
+   "overall": {
+    "rank": 1,
+    "name": "엘론 머스크",
+    "score": 164.9,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "엘론 머스크",
+     "max_mentions": 7,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "엘론 머스크",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 58
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "엘론 머스크",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "엘론 머스크",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "엘론 머스크",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "엘론 머스크",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "엘론 머스크",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "엘론 머스크",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "엘론 머스크",
+     "max_mentions": 7,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "엘론 머스크",
+       "mentions": 7
+      }
+     ],
+     "share_pct": 58
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "엘론 머스크",
+     "max_mentions": 8,
+     "trials": 12,
+     "tied": false,
+     "leaders": [
+      {
+       "name": "엘론 머스크",
+       "mentions": 8
+      }
+     ],
+     "share_pct": 67
+    }
+   ],
+   "questions": 3,
+   "brands": 112,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  },
+  {
+   "key": "animals-pets",
+   "name": "기타 반려동물",
+   "name_en": "Other Pets",
+   "week_start": "2026-12-20",
+   "week_label": "2026-52",
+   "conflict": {
+    "score": 0,
+    "level": "의견 일치",
+    "has_clash": false,
+    "distinct": 1,
+    "n_surfaces": 6,
+    "agree_n": 6,
+    "agree_brand": "사랑앵무",
+    "groups": [
+     {
+      "brand": "사랑앵무",
+      "count": 6
+     }
+    ],
+    "summary": "6곳은 사랑앵무를 가장 많이 언급했어요.",
+    "tied_count": 6
+   },
+   "overall": {
+    "rank": 1,
+    "name": "사랑앵무",
+    "score": 92.5,
+    "previous_rank": null,
+    "delta": null
+   },
+   "picks": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "label": "GPT-6",
+     "lead_name": "사랑앵무",
+     "max_mentions": 4,
+     "trials": 8,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "사랑앵무",
+       "mentions": 4
+      },
+      {
+       "name": "구피",
+       "mentions": 4
+      },
+      {
+       "name": "코카틸",
+       "mentions": 4
+      },
+      {
+       "name": "베타피쉬",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "label": "네이버 브리핑",
+     "lead_name": "사랑앵무",
+     "max_mentions": 4,
+     "trials": 8,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "사랑앵무",
+       "mentions": 4
+      },
+      {
+       "name": "구피",
+       "mentions": 4
+      },
+      {
+       "name": "모란앵무",
+       "mentions": 4
+      },
+      {
+       "name": "플래티",
+       "mentions": 4
+      },
+      {
+       "name": "네온 테트라",
+       "mentions": 4
+      },
+      {
+       "name": "코뉴어",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "label": "Claude",
+     "lead_name": "사랑앵무",
+     "max_mentions": 4,
+     "trials": 8,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "사랑앵무",
+       "mentions": 4
+      },
+      {
+       "name": "구피",
+       "mentions": 4
+      },
+      {
+       "name": "모란앵무",
+       "mentions": 4
+      },
+      {
+       "name": "네온 테트라",
+       "mentions": 4
+      },
+      {
+       "name": "제브라 다니오",
+       "mentions": 4
+      },
+      {
+       "name": "코리도라스",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "Gemini",
+     "lead_name": "사랑앵무",
+     "max_mentions": 4,
+     "trials": 8,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "사랑앵무",
+       "mentions": 4
+      },
+      {
+       "name": "구피",
+       "mentions": 4
+      },
+      {
+       "name": "코카틸",
+       "mentions": 4
+      },
+      {
+       "name": "베타피쉬",
+       "mentions": 4
+      },
+      {
+       "name": "플래티",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요",
+     "lead_name": "사랑앵무",
+     "max_mentions": 4,
+     "trials": 8,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "사랑앵무",
+       "mentions": 4
+      },
+      {
+       "name": "구피",
+       "mentions": 4
+      },
+      {
+       "name": "코카틸",
+       "mentions": 4
+      },
+      {
+       "name": "베타피쉬",
+       "mentions": 4
+      },
+      {
+       "name": "모란앵무",
+       "mentions": 4
+      },
+      {
+       "name": "코뉴어",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 50
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "label": "네이버 AI탭",
+     "lead_name": "사랑앵무",
+     "max_mentions": 4,
+     "trials": 8,
+     "tied": true,
+     "leaders": [
+      {
+       "name": "사랑앵무",
+       "mentions": 4
+      },
+      {
+       "name": "구피",
+       "mentions": 4
+      },
+      {
+       "name": "코카틸",
+       "mentions": 4
+      },
+      {
+       "name": "베타피쉬",
+       "mentions": 4
+      },
+      {
+       "name": "모란앵무",
+       "mentions": 4
+      },
+      {
+       "name": "플래티",
+       "mentions": 4
+      },
+      {
+       "name": "제브라 다니오",
+       "mentions": 4
+      }
+     ],
+     "share_pct": 50
+    }
+   ],
+   "questions": 2,
+   "brands": 46,
+   "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+   }
+  }
+ ]
+}

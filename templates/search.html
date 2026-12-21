@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}{% if q %}'{{ q }}' 검색{% else %}카테고리 찾기{% endif %} — AI 의견충돌 감지기{% endblock %}
+{% block body_class %}page-search{% endblock %}
+{% block content %}
+
+<nav class="crumbs" aria-label="위치">
+  <a href="{{ url_for('home') }}">← 의견충돌 목록</a>
+</nav>
+
+<header class="cat-head">
+  <p class="kicker"><span class="k-dot"></span>FIND A CATEGORY</p>
+  <h1 class="cat-title">어떤 카테고리가 궁금해요?</h1>
+</header>
+
+<form class="search" action="{{ url_for('search') }}" method="get" role="search" autocomplete="off">
+  <label class="sr-only" for="q">카테고리 검색</label>
+  <div class="search-box">
+    <svg class="search-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 4.1 11.5l4.7 4.7 1.4-1.4-4.7-4.7A6.5 6.5 0 0 0 10.5 4Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Z" fill="currentColor"/></svg>
+    <input id="q" name="q" type="search" value="{{ q }}" placeholder="카테고리 검색: 데이팅 앱, 택배, 유튜브 채널…" aria-label="카테고리 검색">
+    <button type="submit">찾기</button>
+  </div>
+  <div class="suggest" id="suggest" hidden></div>
+</form>
+
+{% if is_fixture and fixture_detailed %}
+<div class="callout">샘플 스냅샷 모드에서는 이 4개 카테고리만 상세 리포트가 있어요:
+  {% for c in fixture_detailed %}<a href="{{ url_for('category_detail', key=c.key) }}">{{ c.name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}
+</div>
+{% endif %}
+
+{% if error %}
+<div class="empty-card"><h3>검색하지 못했어요</h3><p>{{ error }}</p></div>
+{% elif q %}
+<p class="search-sum">'<b>{{ q }}</b>' 검색 결과 {{ results|length }}개</p>
+{% else %}
+<p class="search-sum">GenRank.com 한국어 지수의 카테고리 {{ results|length }}개를 보여 드려요.</p>
+{% endif %}
+
+{% if results %}
+<ul class="search-list">
+  {% for c in results %}
+  <li>
+    <a href="{{ url_for('category_detail', key=c.key) }}">
+      <span class="sl-main">
+        <span class="sl-name">{{ c.name }}</span>
+        <span class="sl-sub">{{ c.name_en }}</span>
+      </span>
+      <span class="sl-side">
+        {% if c.leaders %}<span class="sl-leaders">{{ c.leaders|join(' · ') }}</span>{% endif %}
+        <span class="sl-go" aria-hidden="true">→</span>
+      </span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% elif q and not error %}
+<div class="empty-card">
+  <h3>'{{ q }}'에 맞는 카테고리를 찾지 못했어요.</h3>
+  <p>짧게 검색해 보세요. 예: <a href="{{ url_for('search', q='데이팅') }}">데이팅</a>, <a href="{{ url_for('search', q='택배') }}">택배</a>, <a href="{{ url_for('search', q='앱') }}">앱</a></p>
+</div>
+{% endif %}
+{% endblock %}

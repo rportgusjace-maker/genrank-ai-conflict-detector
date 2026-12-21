@@ -1,0 +1,213 @@
+{% extends "base.html" %}
+{% block title %}{{ d.name }} — AI 의견충돌 감지기{% endblock %}
+{% block description %}{{ d.name }}: {{ d.conflict.summary }} 데이터 출처: GenRank.com (측정 주 {{ d.week_label }}){% endblock %}
+{% block body_class %}page-detail{% endblock %}
+{% block content %}
+
+<nav class="crumbs" aria-label="위치">
+  <a href="{{ url_for('home') }}">← 의견충돌 목록</a>
+</nav>
+
+<header class="cat-head">
+  <p class="kicker"><span class="k-dot"></span>CLASH REPORT</p>
+  <h1 class="cat-title">{{ d.name }}</h1>
+  <p class="cat-meta">
+    {% if d.questions %}<span>질문 {{ d.questions }}개</span>{% endif %}
+    {% if d.brands %}<span>브랜드 {{ d.brands }}개</span>{% endif %}
+    {% if d.week_label %}<span>측정 주 <b>{{ d.week_label }}</b></span>{% endif %}
+    {% if d.methodology_version %}<span>방법론 v{{ d.methodology_version }}</span>{% endif %}
+  </p>
+</header>
+
+{% if d.partial_errors %}
+<div class="banner banner-warn" role="note">
+  <span>⚠️</span><span>일부 데이터를 불러오지 못했어요({% for e in d.partial_errors %}{{ e.part }} {{ e.code }}{% if not loop.last %}, {% endif %}{% endfor %}). 나머지 내용은 정상이에요.</span>
+</div>
+{% endif %}
+{% if d.stale_cache %}
+<div class="banner banner-warn" role="note"><span>📡</span><span>GenRank.com API가 잠시 느려서 최근에 받아 둔 응답을 보여 드려요.</span></div>
+{% endif %}
+
+<section class="verdict {% if d.conflict.has_clash %}is-clash{% else %}is-agree{% endif %}">
+  <div class="verdict-top">
+    <div class="verdict-big">
+      {% if d.conflict.has_clash %}
+      <span class="vb-num">{{ d.conflict.distinct }}</span>
+      <span class="vb-text">갈래로<br>갈린 1위</span>
+      {% else %}
+      <span class="vb-num">1</span>
+      <span class="vb-text">목소리로<br>모인 1위</span>
+      {% endif %}
+    </div>
+    <div class="verdict-score">
+      <span class="vs-label">충돌지수</span>
+      <span class="vs-value"><b>{{ d.conflict.score }}</b><small>/100</small></span>
+      <span class="vs-level lvl-{{ 'high' if d.conflict.score >= 60 else ('mid' if d.conflict.score >= 30 else 'low') }}">{{ d.conflict.level }}</span>
+    </div>
+  </div>
+  <div class="meter-bar big"><span style="width: {{ d.conflict.score }}%"></span></div>
+  <p class="verdict-summary">{{ d.conflict.summary }}</p>
+  <p class="verdict-sub">GenRank.com이 4주 동안 모은 6개 AI 서비스의 답변에서, 각 AI가 <b>가장 많이 언급한 브랜드</b>를 비교했어요.</p>
+  {% if d.conflict.tied_count %}
+  <p class="verdict-note">공동 최다가 있는 AI {{ d.conflict.tied_count }}곳은 합산 순위가 높은 브랜드를 대표 1위로 셌어요. 카드의 '공동' 표시를 확인해 주세요.</p>
+  {% endif %}
+</section>
+
+<section class="section">
+  <div class="sec-head">
+    <h2><span class="sec-ico">🗳️</span>AI별 최다 언급 브랜드</h2>
+    <span class="sec-count">{{ d.surfaces|length }}곳</span>
+  </div>
+  <p class="sec-desc">각 AI의 답변 중 그 브랜드를 언급한 답변 수가 가장 많은 곳이에요. 괄호 안은 그 AI가 받은 답변 수 대비 비율.</p>
+  <div class="ai-grid">
+    {% for p in d.picks %}
+    <article class="ai-pick c{{ loop.index0 }}{% if p.tied %} is-tied{% endif %}{% if p.lead_name == d.conflict.agree_brand and d.conflict.has_clash %} is-majority{% endif %}">
+      <div class="ap-head">
+        <i class="dot"></i>
+        <span class="ap-name">{{ p.name }}</span>
+        {% if p.weight_pct is not none %}<span class="ap-weight">가중치 {{ p.weight_pct }}%</span>{% endif %}
+      </div>
+      {% if p.empty %}
+      <div class="ap-brand ap-empty">언급 없음</div>
+      <div class="ap-meta">이번 기간 답변에서 브랜드를 찾지 못했어요</div>
+      {% else %}
+      <div class="ap-brand">{{ p.lead_name }}</div>
+      <div class="ap-meta">{{ p.max_mentions }}/{{ p.trials }} 답변 · {{ p.share_pct }}%</div>
+      {% if p.tied %}
+      <div class="ap-tie">공동 최다: {% for l in p.leaders[:3] %}{{ l.name }}{% if not loop.last %} · {% endif %}{% endfor %}{% if p.leaders|length > 3 %} 외 {{ p.leaders|length - 3 }}곳{% endif %}</div>
+      {% endif %}
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="sec-head">
+    <h2><span class="sec-ico">🏁</span>합산 1위와 순위 변화</h2>
+    {% if d.overall %}<span class="sec-count">합산 1위 {{ d.overall.name }}</span>{% endif %}
+  </div>
+  <p class="sec-desc">GenRank.com 합산 순위는 6개 AI 답변에 시장 가중치를 매겨 더한 값이에요. AI별 최다 언급 1위와 다를 수 있어요.</p>
+  {% if d.overall %}
+  <div class="overall-card">
+    <div class="oc-left">
+      <span class="oc-crown">합산 1위</span>
+      <span class="oc-name">{{ d.overall.name }}</span>
+    </div>
+    <div class="oc-right">
+      {% if d.overall.score is not none %}<span class="oc-score">{{ d.overall.score }}</span><small>점</small>{% endif %}
+      {% if d.overall.delta is not none %}
+        {% if d.overall.delta > 0 %}<span class="delta up">▲{{ d.overall.delta }}</span>
+        {% elif d.overall.delta < 0 %}<span class="delta down">▼{{ -d.overall.delta }}</span>
+        {% else %}<span class="delta flat">변동 없음</span>{% endif %}
+      {% elif d.overall.previous_rank is none %}<span class="delta new">NEW</span>{% endif %}
+    </div>
+  </div>
+  {% endif %}
+  {% if d.movers %}
+  <ol class="movers">
+    {% for m in d.movers %}
+    <li class="mv{% if loop.first %} mv-first{% endif %}">
+      <span class="mv-rank">{{ m.rank }}</span>
+      <span class="mv-name">{{ m.name }}</span>
+      <span class="mv-score">{{ m.score }}</span>
+      {% if m.delta is not none %}
+        {% if m.delta > 0 %}<span class="delta up">▲{{ m.delta }}</span>
+        {% elif m.delta < 0 %}<span class="delta down">▼{{ -m.delta }}</span>
+        {% else %}<span class="delta flat">—</span>{% endif %}
+      {% else %}<span class="delta new">NEW</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="tiny">왼쪽 숫자는 이번 주 합산 순위, 오른쪽 화살표는 지난 에디션({{ d.previous_week or '지난주' }}) 대비 변동이에요.</p>
+  {% endif %}
+</section>
+
+<section class="section">
+  <div class="sec-head">
+    <h2><span class="sec-ico">🔎</span>왜 갈렸을까 — AI마다 본 출처</h2>
+  </div>
+  {% if d.sources.available %}
+  <p class="sec-desc">같은 질문이어도 AI가 인용한 사이트가 달라요. AI별로 가장 많이 인용한 출처예요{% if d.sources.week_start %} ({{ d.sources.week_start }} 주){% endif %}.</p>
+  {% if is_fixture %}
+  <div class="callout">샘플 안내: 지금 보이는 출처 비교는 대표 질문 <b>"가장 좋은 영상 스트리밍 앱은?"</b> 하나의 AI별 출처 목록을 옮긴 샘플이에요. API를 연결하면 카테고리 전체 집계로 바뀝니다.</div>
+  {% endif %}
+  <div class="source-list">
+    {% for s in d.sources.by_ai %}
+    {% if s.top_domains %}
+    <div class="src-row c{{ loop.index0 }}">
+      <div class="src-ai"><i class="dot"></i>{{ s.name }}</div>
+      <div class="src-doms">
+        {% for dm in s.top_domains %}
+        <span class="dom"><b>{{ dm.domain }}</b><small>{{ dm.responses }}답변 · {{ dm.type_label }}</small></span>
+        {% endfor %}
+      </div>
+      {% if s.top_types %}
+      <div class="src-types">주로 보는 출처 유형: {% for t in s.top_types %}{{ t.label }} {{ t.responses }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+      {% endif %}
+    </div>
+    {% endif %}
+    {% endfor %}
+  </div>
+  {% if d.sources.distinct_top_domains %}
+  <p class="tiny">AI마다 가장 많이 인용한 1번 출처가 {{ d.sources.distinct_top_domains }}가지로 갈렸어요. 출처가 다르면 같은 질문에도 다른 브랜드를 앞세우기 쉬워집니다.</p>
+  {% endif %}
+  {% else %}
+  <div class="empty-card">
+    <h3>이 카테고리의 AI별 출처 데이터는 아직 없어요.</h3>
+    <p>{% if is_fixture %}샘플 스냅샷에는 '영상 스트리밍 앱'의 대표 질문 출처만 담았어요. {% endif %}API 키를 연결하면 GenRank.com의 카테고리별 인용 출처를 AI별로 비교해 보여 드려요.</p>
+  </div>
+  {% endif %}
+</section>
+
+<section class="section">
+  <div class="sec-head">
+    <h2><span class="sec-ico">🔥</span>AI별 언급 히트맵</h2>
+    {% if d.window_label %}<span class="sec-count">{{ d.window_label }}</span>{% endif %}
+  </div>
+  <p class="sec-desc">최근 4주 동안 각 AI가 받은 답변 중 이 브랜드를 언급한 답변 수예요. 진할수록 많이 언급했고, 테두리는 그 AI의 최다 언급이에요.</p>
+  <div class="heat-wrap" role="region" aria-label="AI별 언급 히트맵" tabindex="0">
+    <table class="heat">
+      <thead>
+        <tr>
+          <th class="h-name">브랜드</th>
+          {% for s in d.surfaces %}
+          <th class="h-ai" title="{{ s.name }}">{{ s.label }}</th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in d.rows %}
+        <tr>
+          <th class="h-name"><span class="hr-rank">{{ r.rank }}</span>{{ r.name }}</th>
+          {% for c in r.cells %}
+          <td class="hc{% if c.is_top %} top{% endif %}{% if c.mentions == 0 %} zero{% endif %}" style="--h:{{ c.intensity }}" title="{{ r.name }} · {{ d.surfaces[loop.index0].name }}: {{ c.mentions }}/{{ c.trials }} 답변">
+            {{ c.mentions }}
+          </td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="tiny">AI마다 받은 답변 수가 달라서(예: {{ d.trials }}개) 절대 숫자보다 각 칸의 비율을 함께 봐 주세요. 표를 좌우로 밀어서 볼 수 있어요.</p>
+</section>
+
+<section class="section reading">
+  <h2 class="how-title">이 데이터를 읽는 법</h2>
+  <ul class="reading-list">
+    <li><b>'AI별 1위'는 최다 언급 브랜드예요.</b> GenRank.com 공식 'AI별 순위'가 아니라, 4주간 각 AI의 답변에서 그 브랜드를 언급한 답변 수가 가장 많은 곳을 감지기가 뽑은 것이에요. 품질이나 판매 순위가 아닙니다.</li>
+    <li><b>공동 최다가 있을 수 있어요.</b> 최다 언급 수가 같으면 모두 '공동 최다'로 표시하고, 충돌지수 계산에서는 합산 순위가 높은 브랜드를 대표로 씁니다.</li>
+    <li><b>충돌지수 = 1 − (가장 많이 모인 1위를 꼽은 AI 수 ÷ 참여 AI 수).</b> 6곳이 3·3으로 갈리면 50, 4·1·1이면 33이에요.</li>
+    <li><b>측정 주</b>는 한국어 지수 기준 매주 일요일 00:00 KST에 시작해요. 이 화면의 데이터는 {{ d.week_start }} 에디션({{ d.week_label }})이에요.{% if is_fixture %} 정식 API 연결 전에는 2026-51주 공개 페이지에서 옮긴 샘플 스냅샷을 보여 드려요.{% endif %}</li>
+    <li><b>출처: GenRank.com.</b> 이 서비스의 모든 수치와 순위는 GenRank.com API v2 응답에서 나옵니다. <a href="https://www.genrank.com/ko-kr/c/{{ d.key }}" target="_blank" rel="noopener">GenRank.com 원본 카테고리 페이지</a>에서 질문·답변·인용 출처를 직접 확인할 수 있어요.</li>
+  </ul>
+</section>
+
+<div class="share-row">
+  <button class="btn-share" type="button" data-share
+          data-title="{{ d.name }} — AI 의견충돌 감지기"
+          data-text="{{ d.conflict.summary }} (출처: GenRank.com, 측정 주 {{ d.week_label }})">이 리포트 공유하기</button>
+  <a class="btn-ghost" href="{{ url_for('home') }}">다른 카테고리 보기</a>
+</div>
+{% endblock %}

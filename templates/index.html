@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% block title %}AI 의견충돌 감지기{% endblock %}
+{% block body_class %}page-home{% endblock %}
+{% block content %}
+
+<section class="hero">
+  <p class="kicker"><span class="k-dot"></span>6 AI RECOMMENDATION CLASH DETECTOR</p>
+  <h1>같은 질문, <em>다른 1위.</em><br>6개 AI가 갈린<br>카테고리만 모았어요.</h1>
+  <p class="lede">GenRank.com이 매주 6개 AI 서비스에 같은 질문을 던지고, 답변에 나온 브랜드를 세어 순위를 냅니다. 감지기는 카테고리마다 <b>AI별 최다 언급 브랜드</b>를 비교해, 1위가 갈리면 그 이유와 출처 차이까지 보여 드려요.</p>
+
+  <form class="search" action="{{ url_for('search') }}" method="get" role="search" autocomplete="off">
+    <label class="sr-only" for="q">카테고리 검색</label>
+    <div class="search-box">
+      <svg class="search-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 4.1 11.5l4.7 4.7 1.4-1.4-4.7-4.7A6.5 6.5 0 0 0 10.5 4Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Z" fill="currentColor"/></svg>
+      <input id="q" name="q" type="search" placeholder="카테고리 검색: 데이팅 앱, 택배, 유튜브 채널…" inputmode="search" aria-label="카테고리 검색">
+      <button type="submit">찾기</button>
+    </div>
+    <div class="suggest" id="suggest" hidden></div>
+  </form>
+</section>
+
+<div class="weekbar" role="status">
+  {% if index.week_label %}
+  <span class="wb-main"><span class="live-dot"></span>측정 주 <b>{{ index.week_label }}</b> <span class="wb-sub">{{ index.week_start }} 에디션{% if index.methodology_version %} · 방법론 v{{ index.methodology_version }}{% endif %}</span></span>
+  <span class="wb-src">출처: GenRank.com</span>
+  {% else %}
+  <span class="wb-main"><span class="live-dot checking"></span>측정 주를 확인하고 있어요…</span>
+  {% endif %}
+</div>
+
+{% if stale_week %}
+<div class="banner banner-warn" role="note">
+  <span>⏳</span><span>지난주({{ index.week_start }}) 기준 데이터예요. 이번 주({{ week_now }}) 데이터를 새로 불러오는 중이에요.</span>
+</div>
+{% endif %}
+
+{% if index.empty %}
+<section class="empty-state" {% if building %}data-autorefresh="3"{% endif %}>
+  {% if building %}
+  <div class="spinner" aria-hidden="true"></div>
+  <h2>이번 주 의견충돌을 찾는 중이에요</h2>
+  <p>GenRank.com API에서 카테고리별 AI 언급 데이터를 불러오고 있어요. 이 화면은 잠시 뒤 자동으로 새로고침됩니다.</p>
+  {% else %}
+  <h2>아직 탐지 결과가 없어요</h2>
+  <p>처음 방문이면 탐지를 시작해요. 잠시 뒤 다시 새로고침해 주세요.</p>
+  {% endif %}
+</section>
+{% else %}
+
+<section class="section">
+  <div class="sec-head">
+    <h2><span class="sec-ico">⚡</span>이번 주 의견충돌 TOP</h2>
+    <span class="sec-count">{{ index.clashes|length }}개 카테고리</span>
+  </div>
+  <p class="sec-desc">AI별 <b>최다 언급 브랜드</b>가 서로 다른 카테고리예요. 충돌지수가 높을수록 1위가 더 갈렸어요.</p>
+
+  {% if index.clashes %}
+  <div class="clash-list">
+    {% for it in index.clashes %}
+    <a class="clash-card" href="{{ url_for('category_detail', key=it.key) }}">
+      <div class="cc-top">
+        <span class="cc-rank">{{ loop.index }}</span>
+        <span class="cc-name">{{ it.name }}</span>
+        <span class="cc-level lvl-{{ 'high' if it.conflict.score >= 60 else ('mid' if it.conflict.score >= 30 else 'low') }}">{{ it.conflict.level }}</span>
+      </div>
+      <div class="cc-meter" aria-label="충돌지수 {{ it.conflict.score }} / 100">
+        <div class="meter-bar"><span style="width: {{ it.conflict.score }}%"></span></div>
+        <div class="meter-label"><b>충돌지수 {{ it.conflict.score }}</b><span>서로 다른 1위 {{ it.conflict.distinct }}가지</span></div>
+      </div>
+      <p class="cc-summary">{{ it.conflict.summary }}</p>
+      <div class="picks">
+        {% for p in it.picks %}
+        {% if p.lead_name %}
+        <div class="pick c{{ loop.index0 }}{% if p.tied %} is-tied{% endif %}">
+          <span class="pk-ai"><i class="dot"></i>{{ p.label }}</span>
+          <span class="pk-brand">{{ p.lead_name }}</span>
+          <span class="pk-meta">{{ p.max_mentions }}/{{ p.trials }}{% if p.tied %} 공동{% endif %}</span>
+        </div>
+        {% endif %}
+        {% endfor %}
+      </div>
+      <div class="cc-foot">
+        <span>합산 1위 <b>{{ it.overall.name }}</b>{% if it.overall.score %} <small>{{ it.overall.score }}</small>{% endif %}</span>
+        <span class="cc-more">자세히 보기 →</span>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty-card">
+    <h3>이번 주에는 1위가 갈린 카테고리가 없었어요.</h3>
+    <p>탐지 대상 {{ index.scanned }}개 카테고리에서 6개 AI가 모두 같은 브랜드를 가장 많이 언급했어요. 다른 카테고리를 검색해 직접 확인해 보세요.</p>
+  </div>
+  {% endif %}
+</section>
+
+{% if index.consensus %}
+<section class="section">
+  <div class="sec-head">
+    <h2><span class="sec-ico">🤝</span>6곳이 한목소리로 꼽은 카테고리</h2>
+    <span class="sec-count">{{ index.consensus|length }}개</span>
+  </div>
+  <p class="sec-desc">AI를 바꿔 물어도 최다 언급 브랜드가 같았어요.</p>
+  <div class="consensus-list">
+    {% for it in index.consensus %}
+    <a class="consensus-row" href="{{ url_for('category_detail', key=it.key) }}">
+      <div class="cr-main">
+        <span class="cr-name">{{ it.name }}</span>
+        <span class="cr-sum">{{ it.conflict.summary }}</span>
+      </div>
+      <span class="cr-badge">{{ it.conflict.agree_n }}/{{ it.conflict.n_surfaces }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="section how">
+  <h2 class="how-title">감지기는 이렇게 봐요</h2>
+  <ol class="how-steps">
+    {% set panel_names = (index.clashes[0].picks|map(attribute='name')|list) if index.clashes else ((index.consensus[0].picks|map(attribute='name')|list) if index.consensus else []) %}
+    <li><b>질문은 같아요.</b> GenRank.com은 카테고리마다 정해 둔 질문을 {% if panel_names %}{{ panel_names|join('·') }} {{ panel_names|length }}곳에{% else %}6개 AI 서비스에{% endif %} 똑같이 묻습니다.</li>
+    <li><b>AI별 1위를 뽑아요.</b> 감지기는 각 AI가 최근 4주 동안 가장 많이 언급한 브랜드를 그 AI의 '1위'로 봅니다(공동 최다면 합산 순위가 높은 쪽을 대표로).</li>
+    <li><b>갈리면 알려요.</b> 6곳의 1위가 두 가지 이상으로 갈린 카테고리를 모아 충돌지수(1 − 가장 많은 쪽 / 참여 AI 수)로 줄 세웁니다.</li>
+  </ol>
+  <p class="how-more"><a href="{{ url_for('about') }}">측정 주·산식·한계 자세히 보기 →</a></p>
+</section>
+{% endif %}
+{% endblock %}
